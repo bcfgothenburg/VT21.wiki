@@ -1,12 +1,6 @@
-### Course: VT21 Bioinformatics 1 (SC00037)
-<hr>
+## Courses given during spring 2021
 
-  * Genome Browsers
-     * [NCBI](https://github.com/bcfgothenburg/VT21/wiki/Genome-Browsers-I:-NCBI)
-     * [UCSC](https://github.com/bcfgothenburg/VT21/wiki/Genome-Browsers-II:-UCSC)
-     * [Ensembl](https://github.com/bcfgothenburg/VT21/wiki/Genome-Browsers-III%3A-Ensembl)
+  * SC00037: [Bionformatics 1](https://github.com/bcfgothenburg/VT21/wiki/Bioinformatics-1)
+  * SC00035: [R Programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming)
+  * SC00036: [Unix applied to genomic data](https://github.com/bcfgothenburg/VT21/wiki/Unix-applied-to-genomic-data)
 
-  * [Examining HIV genes and proteins](https://github.com/bcfgothenburg/VT21/wiki/Examining-HIV-genes-and-proteins) 
-  * [Proteomics](https://github.com/bcfgothenburg/VT21/wiki/Proteomics) 
-  * [Functional analysis in visceral leishmaniasis](https://github.com/bcfgothenburg/VT21/wiki/Functional-analysis) 
-  
