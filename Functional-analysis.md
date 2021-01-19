@@ -120,4 +120,4 @@ Click at Help and Manual.
 ### Home: [Bioinformatics 1](https://github.com/bcfgothenburg/VT21/wiki/Bioinformatics-1)
 ***
 
-Developed by Katarina Truvé and Marcela Dávila, 2018_
+_Developed by Katarina Truvé and Marcela Dávila, 2018_
