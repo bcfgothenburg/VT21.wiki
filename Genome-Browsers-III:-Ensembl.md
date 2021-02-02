@@ -37,7 +37,7 @@ Click on the ``Gene`` tab at the top of the page then on ``Sequence`` to the lef
 
 Now choose the transcript ``F9-001``, click on it and then ``Exons`` to the left. Scroll down and check how the sequence has now been annotated for instance known variants. 
 
->Q8. How many known stopgain variants can you find in exon 2?
+>Q8. How many known stop gained variants can you find in exon 2?
 
 Then click on ``Protein`` to the left. Scroll down.
 
