@@ -7,7 +7,7 @@ _Course: VT21 Bioinformatics 1 (SC00037)_
    
 ## The Browser
 
-Go to the [Ensembl](http://www.ensembl.org/index.html) genome browser and chose the human assembly ``GRCh37/hg19``.
+Go to the [Ensembl](http://www.ensembl.org/index.html) genome browser and chose the human assembly ``GRCh38``.
 
 For comparison we will look at the same gene as we have done previously F9 (``ENSG00000101981``)
 
@@ -52,8 +52,8 @@ Go to [BioMart](http://www.ensembl.org/biomart/martview/5ac9b47cf3ebe667be370e92
 
 First, let's identify the human coding genes that are related to coagulation. Select the following:
 
- * Database : Ensembl Genes 99
- * Dataset : Human genes (GRCh38.p13)
+ * Database : Ensembl Genes 102
+ * Dataset : Human genes (GRCh38)
  
 On your left click on ``Filters``. Select only protein coding genes: ``Gene -> Gene type -> protein_coding``. **Find the text by scrolling through the window**. 
 And then under ``Gene Ontology`` select ``GO Term Name`` and type ``coagulation``, this will restrict
