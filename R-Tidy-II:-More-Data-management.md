@@ -27,8 +27,8 @@ Thereafter and count/tally to the dataset in the dataset mtcars by using the `ad
 Good Luck\!
 ***
   
-### Next: [Tidyverse: Statistics](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-III:-Statistics) 
+### Next: [Tidyverse: Statistics](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-III:-Statistics) 
 ### Previous: [Data Wrangling With Tidyverse](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-I:-Data-Wrangling-With-Tidyverse) 
-### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
 
 _Developed by Björn Andersson (2020)_
