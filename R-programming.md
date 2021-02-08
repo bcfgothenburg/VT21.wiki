@@ -1,0 +1,13 @@
+### SC00035: VT21 R programming 
+<hr>
+
+
+Exercises for the course:
+
+  * [Introduction to R](https://github.com/bcfgothenburg/VT21/wiki/Introduction-to-R) 
+  * [Script Writing](https://github.com/bcfgothenburg/VT21/wiki/Script-Writing) 
+  * [Experimental design](https://github.com/bcfgothenburg/VT21/wiki/Experimental-design) 
+  * [Statistics in R](https://github.com/bcfgothenburg/VT21/wiki/Statistics-in-R) 
+  * [Visualization](https://github.com/bcfgothenburg/VT21/wiki/Visualization) 
+  * [If You Have Time: Tidyverse Exercise](https://github.com/bcfgothenburg/VT21/wiki/Tidyverse) 
+  * [Exam Home Assignment](https://github.com/bcfgothenburg/VT21/wiki/Exam-Home-assignment) 
