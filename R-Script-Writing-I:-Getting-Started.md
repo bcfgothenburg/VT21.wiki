@@ -10,4 +10,4 @@ In total we will therefore need to write three different scripts. Try to keep yo
 
 ***
 ### Next: [Script 1](https://github.com/bcfgothenburg/VT21/wiki/R-Script-Writing-II:-Script-1) 
-### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming-fundamentals) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
