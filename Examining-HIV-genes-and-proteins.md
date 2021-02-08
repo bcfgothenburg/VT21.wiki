@@ -115,7 +115,7 @@ When you've thought about the problem, you can read this brief [explanation](htt
 
 A number of drugs against HIV have been developed. One example is AZT which acts as an inhibitor to the reverse transcriptase (RT) encoded by the HIV genome. AZT binds to the active site of the RT and as a result blocks its polymerase activity. However, the mutation frequency of the HIV genome is very high, and resistance to AZT develops easily. This typically occurs by changing amino acids close to the active site so that the affinity for AZT is reduced.
 
-The ``rt_isolates.fa`` file contains amino acid sequences of the RT from AZT resistant as well as sensitive strains. 
+The [``rt_isolates.fa``](https://github.com/bcfgothenburg/VT21/blob/main/rt_isolates.fa) file contains amino acid sequences of the RT from AZT resistant as well as sensitive strains. 
 
 Use [ClustalO](http://www.ebi.ac.uk/Tools/msa/clustalo/) again and make a multiple alignment of the RT isolates.
 
