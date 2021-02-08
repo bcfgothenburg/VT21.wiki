@@ -56,8 +56,8 @@ Read the help pages by typing `?glance.lm` and `?augment.lm` in the R console in
 **Take home message**: The functions from the `broom` package transforms the output from a statistical test to a standardized format which is easy to deal with. The help pages for packages, functions and datasets are so helpful that they are used on a daily basis by most of us.
 
 ***
-### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-IV:-Vizualisation) 
-### Previous: [Working with R Notebooks](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-R-Notebooks) 
-### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-IV:-Vizualisation) 
+### Previous: [Working with R Notebooks](https://github.com/bcfgothenburg/VT21/wiki/R-Intro-II:-Working-with-R-Notebooks) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
 
 _Developed by Jari Martikainen (2020)_
