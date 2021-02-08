@@ -39,7 +39,7 @@ Compare the ORFs you got to these proteins:
 
 ## Translation of nucleotide sequences
 
-An mRNA molecule directs the synthesis of proteins. Each codon (=triplet, three base sequence) specifies an amino acid according to the genetic code. ``sixpack`` is another program from the EMBOSS package that translates a sequence into its six possible reading frames. Use the program to translate the mRNA of the GAG gene: ``gag_mrna.fa``, using default parameters.
+An mRNA molecule directs the synthesis of proteins. Each codon (=triplet, three base sequence) specifies an amino acid according to the genetic code. ``sixpack`` is another program from the EMBOSS package that translates a sequence into its six possible reading frames. Use the program to translate the mRNA of the GAG gene: [``gag_mrna.fa``](https://github.com/bcfgothenburg/VT21/blob/main/gag_mrna.fa), using default parameters.
 
 The program will create two output files in the same page: ``outfile`` and ``outseq``.
 
@@ -64,7 +64,7 @@ SLFGNDPSSQ
 
 ## Finding repeats 
 
-Repeat regions within the genome can be identified when the sequence is compared to itself. The ``dottup`` program performs such comparisons and plots them for visualization. The ``hiv_ltr_dna.fa`` sequence has a portion of the HIV genome covering the first and last 500 nucleotides. Run ``dottup`` with default parameters.
+Repeat regions within the genome can be identified when the sequence is compared to itself. The ``dottup`` program performs such comparisons and plots them for visualization. The [``hiv_ltr_dna.fa``](https://github.com/bcfgothenburg/VT21/blob/main/hiv_ltr_dna.fa) sequence has a portion of the HIV genome covering the first and last 500 nucleotides. Run ``dottup`` with default parameters.
 
 In the schematic representation of the HIV genome (see above) you can see a region in the 5' terminal part similar to a region in the 3' terminal end.
 
@@ -76,7 +76,7 @@ Acquired Immune Deficiency Syndrome (AIDS) is caused by two closely related vari
 
 To identify similar proteins in other organisms we use BLAST, which you can reach at [NCBI](https://blast.ncbi.nlm.nih.gov/Blast.cgi).
 
-Use the ``rev_prot.fa`` (the reverse transcriptase in HIV) and use it as query
+Use the [``rev_prot.fa``](https://github.com/bcfgothenburg/VT21/blob/main/rev_prot.fa) (the reverse transcriptase in HIV) and use it as query
  at the NCBI BLAST. Select ``Swissprot`` as database and run. 
 
 You should find numerous hits that correspond to REV proteins from different HIV-1 isolates, that have good e-values (e-values smaller than 0.001). Compare some of this hits to the ones that have e-values greater than 0.001.
@@ -91,7 +91,7 @@ You may also find hits to REV proteins from human HIV-2 and monkey viruses named
 Multiple alignments - Origin of HIV
 -----------------------------------
 
-``env_prot.fa`` has 13 different protein sequences from isolates of HIV1, HIV2, chimpanzee (SIVCZ) and macaque monkey (SIVM1 and SIVML).
+[``env_prot.fa``](https://github.com/bcfgothenburg/VT21/blob/main/env_prot.fa) has 13 different protein sequences from isolates of HIV1, HIV2, chimpanzee (SIVCZ) and macaque monkey (SIVM1 and SIVML).
 
 Go to [ClustalO](http://www.ebi.ac.uk/Tools/msa/clustalo/), the web interface of a multiple sequence alignment program. Upload the ``env_prot.fa`` file. Check that you are selecting ``protein`` as format and run with default parameters.
 
