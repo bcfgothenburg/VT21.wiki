@@ -57,7 +57,7 @@ Read the help pages by typing `?glance.lm` and `?augment.lm` in the R console in
 
 ***
 ### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-IV:-Vizualisation) 
-### Previous: [Working with R Notebooks](https://github.com/bcfgothenburg/VT21/wiki/R-Intro-II:-Working-with-R-Notebooks) 
+### Previous: [More Data Management](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-II:-More-Data-Management) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
 
 _Developed by Jari Martikainen (2020)_
