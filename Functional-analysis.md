@@ -9,12 +9,12 @@ what are their functions and/or to which pathways they belong to, in other words
 >>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed. For your report you are welcome to try other options.
 
 ## Investigate Protein Interaction
-First take your genelist and sort it according to adjusted p-value.
-> Q1. What is the name of the most significant gene?
+Sort your list in some different ways to answer the questions below:
+> Q1. What is the name of the most significant differentially expressed protein?
 
-> Q2. What is the name of the most upregulated gene that is also significant? (padj < 0.01)
+> Q2. What are the names of the most up- and down regulated proteins that are also significant? (for < 0.01)
 
-> Q3. Find out something about the function of these genes. Use e.g. NCBI gene.
+> Q3. Find out something about the function of the most downregulated protein. Use Uniprot https://www.uniprot.org/uniprot/.
 
 Go to [HPRD ](http://www.hprd.org) - Query and enter the protein names.
 
