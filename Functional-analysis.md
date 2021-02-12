@@ -71,11 +71,11 @@ Give the answer for both GOrilla and REViGO
 ***
 ## GO enrichment analysis with PANTHER
 
-To find which GO terms are over-represented (or under-represented) in a gene set, it is necessary to perform an enrichment analysis. This can be done with [PANTHER](http://pantherdb.org/).
-Note that in Panther you only upload a target set, which can be ranked or not ranked. The background is incorporated in the program. 
-Use your preferred set of significant genes to explore:
+Panther is another tool that can be used to perform an overrepresentation analysis of GO terms.  [PANTHER](http://pantherdb.org/).
+Note that in Panther you may upload a target set and a background.
 
-* Functional classification viewed in pie chart
+Use your preferred set of significant proteins to explore:
+
 * Statistical overrepresentation test
   * Explore different Annotation Data Sets
   * Make sure to have a look at the different visualizations when you use a PANTHER Annotation Data Set
