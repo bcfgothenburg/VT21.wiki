@@ -5,7 +5,7 @@ _Course: VT21 Bioinformatics 1 (SC00037)_
 
 ## The Data
 
-Start by downloading the data by clicking [here](https://github.com/bcfgothenburg/VT21/blob/main/expression_data.xlsx).
+Start by downloading the data by clicking [here](https://github.com/bcfgothenburg/VT21/blob/main/expression_data.xlsx?raw=true).
 
 Your input data should look similar to: 
 
