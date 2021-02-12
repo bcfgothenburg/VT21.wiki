@@ -72,13 +72,13 @@ Give the answer for both GOrilla and REViGO
 ## GO enrichment analysis with PANTHER
 
 Panther is another tool that can be used to perform an overrepresentation analysis of GO terms.  [PANTHER](http://pantherdb.org/).
-Note that in Panther you may upload a target set and a background.
+Note that in Panther you may upload a target set and your own background. You also have the option to use a Reference List that includes all genes from a whole genome as the background. 
 
 Use your preferred set of significant proteins to explore:
 
 * Statistical overrepresentation test
-  * Explore different Annotation Data Sets
-  * Make sure to have a look at the different visualizations when you use a PANTHER Annotation Data Set
+  * For now choose the Annotation Data Set: GO Biological process complete 
+ 
 > Q10. Compare with your results from Gorilla
 ***
 <p  align="center">
@@ -88,14 +88,14 @@ Use your preferred set of significant proteins to explore:
 
 ## Pathway analysis with REACTOME
 
-Besides the function of the genes, it is also important to place the important genes in a more biological context (aka. pathways). [REACTOME](https://reactome.org) is a curated open source pathway database, that shows us a visualization of how molecules interact with each other.
+Besides the function of the genes annotated as GO terms, proteins and genes can also be placed in pathways. Reactome is a pathway database that can be used for overrepresentation analysis.  [REACTOME](https://reactome.org) is a curated open source pathway database, that may show us a visualization of how molecules interact with each other.
 
-Go to the ``Analyze Data`` page and paste your list of significant genes. 
+Go to the ``Analyze Data`` page and paste your list of significant proteins. 
 In the detail panel you will se a sorted list with the most enriched pathways at top. Click on one of them and see to the left how this pathway is placed in the hierarchy of pathways. Now click at the node representating the most enriched pathway in the pathway panel to get a more detailed picture. 
 
-> Q11. Zoom in to check what genes were in your submitted set? (in most enriched pathway) 
+> Q11. Zoom in to check what proteins were in your submitted set? (in most enriched pathway) 
 
-> Q12. Take picture for download that shows some of your submitted genes. 
+> Q12. Take picture for download that shows some of your submitted proteins. 
 
 > Q13. Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
 
