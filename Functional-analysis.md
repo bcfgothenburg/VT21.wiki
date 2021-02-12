@@ -42,21 +42,23 @@ In String you can also upload more than one protein at once. Try to up-load the 
 ## GO analysis assignment with GOrilla
 
 [GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of proteins/genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
-one single ranked list (ranked by adjusted p-value).
+one single ranked list (ranked by adjusted p-value/fdr).
 
 First start to upload a single list, that is your list with DE proteins sorted by fdr.
 You should only have the Uniprot accession IDs in the list when you submit to Gorilla.
-> Q8. What are the most enriched GO terms?
+Tick Show output also in REViGO.
+> Q8. What is the most enriched GO term?
+Click Visualize output in REViGO. Use default settings and start REViGO.
+> Q9. What is the most enriched GO term in REViGO
 
-Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.01. I you prefer you may also chose e.g. the 500 most significant genes.
-If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Now divide the list in up-regulated and down-regulated genes. 
+Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.05. 
+Then divide the list in up-regulated and down-regulated proteins. 
 Paste your extracted Uniprot accession IDs directly into the tool ``GOrilla`` as your target set.
 
-You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
-
-
 As for the _background_ set, you can use the full set of proteins``.
+
 > Q9. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
+
 
 
 ***
