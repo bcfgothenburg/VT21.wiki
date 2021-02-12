@@ -32,7 +32,7 @@ Now look at [String](https://string-db.org). Note that here edges do not necessa
 
 In String you can also upload more than one protein at once. Try to up-load the 20 most significant genes.
 
->Q7. In settings tick only "from curated databases" or "experimentally determined" Do any of the proteins functionally interact? 
+>Q7. In settings tick only "databases" and "experiments" Do any of the proteins functionally interact? Click on the edge, what does it tell you?
 
 ***
 <p  align="center">
