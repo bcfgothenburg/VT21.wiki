@@ -1,7 +1,7 @@
 _Course: VT21 Bioinformatics 1 (SC00037)_
 <hr>
 
-**The aim of this practical is to get familiar with some statistical and bioinformatics methods to analyze QMS data, such as clustering, statistical significance among two groups, graphical representation and pathway analysis.**
+**The aim of this practical is to get familiar with some statistical and bioinformatics methods to analyze QMS data, such as clustering, statistical significance among two groups and graphical representation.**
 
 ## The Data
 
@@ -65,7 +65,7 @@ It is common that in some experiments, we would have proteins without expression
 mydata <- mydata %>% drop_na
 ```
   
->Q. Did you have any NA values? Hint: use ``nrow(mydata)``
+>Q1. Did you have any NA values? Hint: use ``nrow(mydata)``
 
 Now let's select data columns that contain the protein expression values: 
 
@@ -87,7 +87,7 @@ If the data is skewed to the right it is a good idea to log-transform to get clo
 
 Save the plots by clicking on ``File -> Save as -> Image`` in R.
 
->Q. Do you need to log-transform?
+>Q2. Do you need to log-transform?
 
 If you need to log-transform use the function ``log2``:
 
@@ -125,7 +125,7 @@ By plotting it, we can identify which PC's are the ones that explain the variabi
 plot(pc)
 ```
  
->Q. Which PC's would be important to have a look at?
+>Q3. Which PC's would be important to have a look at?
 
 Now, let's visualize the PCA for the samples:
 
@@ -151,7 +151,7 @@ as.data.frame(pc_comp) %>%
   theme_classic()                                            # set a classic theme
 ```
  	
->Q. What can you conclude from this plot?
+>Q4. What can you conclude from this plot?
 
 
 ## Fold change
@@ -212,7 +212,7 @@ Let's use the ``t.test`` function:
 t.test(exprdata_log[1,1:3], exprdata_log[1,4:6])
 ```
 
->Q. What is the p-value of this test? Is it significant?
+>Q5. What is the p-value of this test? Is it significant?
 
 ``apply`` and ``cbind`` will help us again, to calculate the p-values for every protein:
 	
@@ -233,7 +233,7 @@ exprdata_out <- cbind(exprdata_out, fdr = p.adjust(exprdata_out$pvalue, method="
 head(exprdata_out)
 ```
 
->Q. Are the protein candidates you identified before, statistically significant? Hint: use ``res[res$fdr < 0.05, ]`` to display the significant proteins based on FDR.
+>Q6. Are the protein candidates you identified before, statistically significant? Hint: use ``res[res$fdr < 0.05, ]`` to display the significant proteins based on FDR.
 
 To count the number of statistically significant changes, we can:
 
@@ -243,7 +243,7 @@ sum(exprdata_out$pvalue < 0.05)
 sum(exprdata_out$fdr < 0.05)
 ```
 
->Q. Why are there less statistically significant changes when we filter our data based on FDR?
+>Q7. Why are there less statistically significant changes when we filter our data based on FDR?
 
 Save the results in an excel file
 
@@ -280,7 +280,7 @@ heatdata2 <- as.matrix(set)
 heatmap(heatdata2, Colv=NA, margins = c(7,5))
 ```
 
->Q. What can you say about the distribution of significantly up-regulated and down-regulated proteins from this plot?
+>Q8. What can you say about the distribution of significantly up-regulated and down-regulated proteins from this plot?
 
 You can save the plots by clicking on ``Export -> Save as Image``.
 
