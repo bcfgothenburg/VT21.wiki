@@ -27,12 +27,12 @@ Now go to [BioGRID](https://thebiogrid.org) and check the same protein here.
 
 > Q6. Why do you think there is a difference? 
 
-Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20. You can check the color coding under legends to see what kind of interactions there are in the graph. 
+Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 50. You can check the color coding under legends to see what kind of interactions there are in the graph. 
 
 
 In String you can also upload more than one protein at once. Try to up-load the 20 most significant genes.
 
->Q7. Are any of the proteins known to physically interact e.g. color of edge for "from curated databases" or "experimentally determined"?
+>Q7. In settings tick only "from curated databases" or "experimentally determined" Do any of the proteins functionally interact? 
 
 ***
 <p  align="center">
