@@ -14,11 +14,12 @@ Sort your list in some different ways to answer the questions below:
 
 > Q2. What are the accession IDs of the most up- and down regulated proteins that are also significant? (fdr < 0.01)
 
-> Q3. Go to Uniprot https://www.uniprot.org/uniprot/. Search for you most downregulated protein.   What is the name of the protein? And what is its function?
+Go to Uniprot https://www.uniprot.org/uniprot/. Search for you most downregulated protein.
+> Q3. What is the full name of the protein? And what is its function?
 
-Go to [HPRD ](http://www.hprd.org) - Query and enter the protein name
+Go to [HPRD ](http://www.hprd.org) - Query and enter the protein accession, search
 
-> Q4. How many interactions do these genes have in HPRD?
+> Q4. How many interactions does this protein have in HPRD?
 
 Now go to [BioGRID](https://thebiogrid.org) and check the two genes again.
 
