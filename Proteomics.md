@@ -11,8 +11,6 @@ Your input data should look similar to:
 
 ![proteomics.png](http://bio.biomedicine.gu.se/~marcela/courses/2016/proteomics/_images/proteomics.png)
 
-Save it as a tab delimited file (txt).
-
 >Make a note of the number of columns and rows (excluding the header)
 
 ## Data preprocessing
