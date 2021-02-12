@@ -41,24 +41,23 @@ In String you can also upload more than one protein at once. Try to up-load the 
 ***
 ## GO analysis assignment with GOrilla
 
-[GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
+[GOrilla](http://cbl-gorilla.cs.technion.ac.il) is one of many tools for identifying and visualizing enriched GO terms in ranked lists of proteins/genes. It can be used in two ways: a) upload two lists, your chosen significant set and a background or b) 
 one single ranked list (ranked by adjusted p-value).
 
-First start to upload a single list, that is your list with DE genes sorted by adjusted p-value.
-You should only have the Gene symbols or Ensembl IDs in the list when you submit to Gorilla.
+First start to upload a single list, that is your list with DE proteins sorted by fdr.
+You should only have the Uniprot accession IDs in the list when you submit to Gorilla.
 > Q8. What are the most enriched GO terms?
 
 Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.01. I you prefer you may also chose e.g. the 500 most significant genes.
 If you wish you can set a cut off for fold-change. It is common to set it to ``-1 > log2 foldchange > 1``. Now divide the list in up-regulated and down-regulated genes. 
-Paste your extracted `Ensemble IDs or GeneSymbols directly into the tool ``GOrilla`` as your target set.
+Paste your extracted Uniprot accession IDs directly into the tool ``GOrilla`` as your target set.
 
 You are free to choose to look at all ontologies or choose a main GO class (process, function, or component) to focus on. 
-Tick the option to display results with ``REViGO``.
 
-As for the _background_ set, you can use the full set of genes in your ``VL_vs_Ctrl_DE.txt``.
+
+As for the _background_ set, you can use the full set of proteins``.
 > Q9. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
 
-[REViGO](http://revigo.irb.hr/) is a tool that clusters and removes redundant GO-terms. From ``GOrilla`` follow the link ``Visualize output in REViGO`` and ``Start Revigo``.  Explore the table of clustered GO terms and different graph options. Note that you can also download R-scripts to plot your data using R locally.  This makes it possible for you to modify the figures if you like. 
 
 ***
 <p  align="center">
