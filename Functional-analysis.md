@@ -10,11 +10,11 @@ what are their functions and/or to which pathways they belong to, in other words
 
 ## Investigate Protein Interaction
 Sort your list in some different ways to answer the questions below:
-> Q1. What is the name of the most significant differentially expressed protein?
+> Q1. What is the accession ID of the most significant differentially expressed protein?
 
-> Q2. What are the names of the most up- and down regulated proteins that are also significant? (fdr < 0.01)
+> Q2. What are the accession IDs of the most up- and down regulated proteins that are also significant? (fdr < 0.01)
 
-> Q3. Find out something about the function of the most downregulated protein. Use Uniprot https://www.uniprot.org/uniprot/.
+> Q3. Go to Uniprot https://www.uniprot.org/uniprot/. Search for you most downregulated protein.   What is the name of the protein? And what is its function?
 
 Go to [HPRD ](http://www.hprd.org) - Query and enter the protein name
 
