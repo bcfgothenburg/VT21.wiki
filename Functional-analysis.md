@@ -21,11 +21,11 @@ Go to [HPRD ](http://www.hprd.org) - Query and enter the protein accession, sear
 
 > Q4. How many interactions does this protein have in HPRD?
 
-Now go to [BioGRID](https://thebiogrid.org) and check the two genes again.
+Now go to [BioGRID](https://thebiogrid.org) and check the same protein here.
 
 > Q5. How many interactions do you find for the two genes in BioGRID? 
 
-> Q6. Why do you think there is a difference? Make network graphs and download.
+> Q6. Why do you think there is a difference? 
 
 Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20. You can check the color coding under legends to see what kind of interactions there are in the graph. 
 
