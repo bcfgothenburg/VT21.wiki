@@ -47,9 +47,11 @@ one single ranked list (ranked by adjusted p-value/fdr).
 First start to upload a single list, that is your list with DE proteins sorted by fdr.
 You should only have the Uniprot accession IDs in the list when you submit to Gorilla.
 Tick Show output also in REViGO.
-> Q8. What is the most enriched GO term?
+Focus for now only on the GO class process
+
+> Q8. a)What is the most enriched GO term?
 Click Visualize output in REViGO. Use default settings and start REViGO.
-> Q9. What is the most enriched GO term in REViGO
+> b)What is the most enriched GO term in REViGO
 
 Then try the ``two lists`` approach. First extract the genes from your list that are significant using the threshold padj < 0.05. 
 Then divide the list in up-regulated and down-regulated proteins. 
@@ -58,6 +60,7 @@ Paste your extracted Uniprot accession IDs directly into the tool ``GOrilla`` as
 As for the _background_ set, you can use the full set of proteins``.
 
 > Q9. What are the most enriched GO terms now for up-regulated and down-regulated genes separately?
+Give the answer for both GOrilla and REViGO
 
 
 
