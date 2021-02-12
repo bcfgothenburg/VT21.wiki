@@ -5,6 +5,8 @@ _Course: VT21 Bioinformatics 1 (SC00037)_
 
 ## The Data
 
+Start by downloading the data by clicking [here](https://github.com/bcfgothenburg/VT21/blob/main/expression_data.xlsx).
+
 Your input data should look similar to: 
 
 ![proteomics.png](http://bio.biomedicine.gu.se/~marcela/courses/2016/proteomics/_images/proteomics.png)
@@ -21,79 +23,79 @@ Start ``RStudio``.
 
 Select the directory where you have stored your data: ``Session -> Set working directory``  and point where you have your text file stored.
 
-The next command, will read the data into a variable that we can then manipulate and analyze.``header`` tells R that you have headers in your input data, ``sep`` indicates how the columns are identified, in our case with tabs; and ``dec`` indicates the character that is used as decimal point. Check which decimal point you have in your file and use ``dec="."`` if it's a dot, otherwise use:
+Load the `tidyverse`, `readxl` and `writexl` packages
 
-
-```r
-myData <- read.delim("Test_set.txt", header=TRUE, sep="\t", dec=",", na.strings="")
+```{r eval=FALSE}
+library(tidyverse)
+library(readxl)
+library(writexl)
 ```
 
-The ``head`` command above will let you see the first columns of your variables, quite handy if you want to know what is stored in the different variables:
+If you do not have the packages pre-installed you can install them using `install("tidyverse")`, `install("readxl")` and `install("writexl")`. Do not forget to load the packages using the commands above.
+
+The next command, will read the data into a variable that we can then manipulate and analyze:
+
+```r
+mydata <- read_xlsx("expression_data.xlsx")
+```
+
+The ``head`` command below will let you see the first columns of your variables, quite handy if you want to know what is stored in the different variables:
 	
 
 ```r
-head(myData)
+head(mydata)
 ```
 
 The  ``tail`` command will show you the last lines of your variables:
 
 
 ```r
-tail(myData)
+tail(mydata)
 ```
 	
-Now let's select data columns that have the protein expression:
+To check how many values (or proteins we have):
 
 
 ```r
-expr <- myData[,2:9] 	
-head(expr)
+nrow(mydata)
 ```
 
-Let's add the name of the proteins to each row. We can access them with the ``row.names`` function:
+It is common that in some experiments, we would have proteins without expression values, it is then necessary to remove those ``NA`` values. We can remove them with the ``drop_na`` function:
 
 
 ```r
-head(myData[,1])
-row.names(expr) <- myData[,1]
-head(expr)
+mydata <- mydata %>% drop_na
 ```
   
-To check how many values (or proteins we have):
- 
+>Q. Did you have any NA values? Hint: use ``nrow(mydata)``
+
+Now let's select data columns that contain the protein expression values: 
 
 ```r
-nrow(expr)
+exprdata <- mydata %>% select(Control_1:Hypoxia_3)
+head(exprdata)
 ```
-
-It is common that in some experiments, we would have proteins without expression values, it is then necessary to remove those ``NA`` values. We can remove them with
-the ``na.omit`` function:
-
-
-```r
-expr <- na.omit(expr)
-```
- 
->Q. Did you have any NA values? Hint: use ``nrow(expr)``
 
 We need to check that the data is normally distributed. Sometimes the data is skewed to the right. Check if the distribution skewed to the right
 
+
 ```r
-hist(unlist(expr),100)
+hist(unlist(exprdata))
 ```
-If the data is skewed to the right it is a good idea to log-transform to get closer to a normal distribution. The histogram below is an example of rightly skewed data:
+ 
+If the data is skewed to the right it is a good idea to log-transform to get closer to a normal distribution as the T-test assumes data is normally distributed. The histogram below is an example of rightly skewed data:
 
 ![](http://bolt.mph.ufl.edu/files/2012/07/images-mod1-histogram5.gif)
 
-Save the plots by clicking on ``File -> Save as -> PDF`` in R.
+Save the plots by clicking on ``File -> Save as -> Image`` in R.
 
 >Q. Do you need to log-transform?
 
 If you need to log-transform use the function ``log2``:
 
 ```r
-expr.log <- log2(expr)
-hist(unlist(expr.log),100)
+exprdata_log <- log2(exprdata)
+hist(unlist(exprdata_log))
 ```
 
 
@@ -106,15 +108,15 @@ Since we have the data per protein, and we want to check the difference per samp
 
 
 ```r
-expr.t <- t(expr.log)
-head(expr.t[,1:5])
+exprdata_log_t <- t(exprdata_log)
+head(exprdata_log_t[,1:5])
 ```
  
 We then save the PCA calculation:
 
 
 ```r
-expr.t.pc <- prcomp(expr.t, center=TRUE, scale=TRUE)
+pc <- prcomp(exprdata_log_t, center=TRUE, scale=TRUE)
 ```
 ``center`` indicates whether the variables should be shifted to be zero centered and ``scale`` indicates whether the variables should be scaled to have unit variance.
 
@@ -122,7 +124,7 @@ By plotting it, we can identify which PC's are the ones that explain the variabi
 
 
 ```r
-plot(expr.t.pc)
+plot(pc)
 ```
  
 >Q. Which PC's would be important to have a look at?
@@ -131,13 +133,25 @@ Now, let's visualize the PCA for the samples:
 
 
 ```r
-pc <- expr.t.pc$x
-plot(pc[1:8,1], pc[1:8,2], col="white", xlab="PC1", ylab="PC2")
-text(pc[1:4,1], pc[1:4,2], colnames(expr.log)[1:4])
-text(pc[5:8,1], pc[5:8,2], colnames(expr.log)[5:8], col="red")
+pc_comp <- pc$x
+plot(pc_comp[1:6,1], pc_comp[1:6,2], col=rep(c(1, 2), each=3), xlab="PC1", ylab="PC2", pch=16)
+text(pc_comp[1:3,1], pc_comp[1:3,2], colnames(exprdata_log)[1:3], col=1, pos=4)
+text(pc_comp[4:6,1], pc_comp[4:6,2], colnames(exprdata_log)[4:6], col=2, pos=2)
 ```
 
-``col`` sets the color, while ``xlab`` and ``ylab`` sets the labels for the *x* and *y* axis.
+``col`` sets the color, while ``xlab`` and ``ylab`` sets the labels for the *x* and *y* axis. The ``pos`` argument specifies the position of the text relative to the points.
+
+The ggplot2 way is:
+
+```r
+as.data.frame(pc_comp) %>% 
+  mutate(Group = str_remove(colnames(exprdata), "_.")) %>%   # create group variable
+  ggplot(aes(PC1, PC2, color=Group, label=row.names(.))) +   # plot PC1 and PC2
+  geom_point() +                                             # add points
+  geom_text(size=3, nudge_y = 2) +                           # add text and adjust relative to the points
+  xlim(c(-50,50)) +                                          # set limits for x-axis
+  theme_classic()                                            # set a classic theme
+```
  	
 >Q. What can you conclude from this plot?
 
@@ -150,31 +164,25 @@ As a first step, we need to merge our biological replicates, so let's calculate 
 
 
 ```r
-mean(as.numeric(expr[1,1:4])) 
-```
-
-In principal we would need to do this for every row!, however, R helps us to analyze all the data in one single step. The ``apply`` function tells R to do the same calculation over the entire data (How to use ``apply`` is out of the scope for this practical, but feel free to ask if you are curious):
-
-
-```r
-head(apply(expr[,1:4], 1, mean))
+head(apply(exprdata[,1:3], 1, mean))
 ```
 
 Now, we will use ``cbind`` to add the results (in this case the calculated means) as 2 extra columns at the end of our data matrix:
-	
+
 
 ```r
-expr.mn <- cbind(expr, mean_plus = apply(expr[,1:4], 1, mean), mean_minus = apply(expr[,5:8], 1, mean))
-head(expr.mn)
+exprdata_out <- cbind(Accession=mydata$Accession,
+                     exprdata, 
+                     mean_Control = apply(exprdata[,1:3], 1, mean), 
+                     mean_Hypoxia = apply(exprdata[,4:6], 1, mean))
+head(exprdata_out)
 ```
   
-Now, let's use the ``foldchange`` function:
+Now let's compute the log2-fold change:
 
 
 ```r
-install.packages("gtools")
-library(gtools) 
-foldchange(expr.mn$mean_plus[1], expr.mn$mean_minus[1])
+exprdata_out <- exprdata_out %>% mutate(log2FC = log2(mean_Hypoxia/mean_Control))
 ```
 	
 Let's calculate the foldchanges for all the data and add them as a separate columns:
@@ -185,12 +193,12 @@ expr.mn.fc <- cbind(expr.mn, Fold_change = foldchange(expr.mn$mean_plus, expr.mn
 head(expr.mn.fc)
 ```
 	
-For this example we are going to filter the data with fold changes of ``+/-2``, but in principal you can use any threshold:
+For this example we are going to filter the data with log2-fold changes of ``+/-1``, but in principal you can use any threshold:
 
 
 ```r
-expr.mn.fc[ which(expr.mn.fc$`Fold_change` > 2), ]
-expr.mn.fc[ which(expr.mn.fc$`Fold_change` < -2), ]
+exprdata_out %>% filter(log2FC > 1)
+exprdata_out %>% filter(log2FC < -1)
 ```
 
 Make a note of these proteins. 
@@ -203,7 +211,7 @@ Let's use the ``t.test`` function:
 
 
 ```r
-t.test(log2(expr[1,1:4]), log2(expr[1,5:8]))
+t.test(exprdata_log[1,1:3], exprdata_log[1,4:6])
 ```
 
 >Q. What is the p-value of this test? Is it significant?
@@ -212,8 +220,9 @@ t.test(log2(expr[1,1:4]), log2(expr[1,5:8]))
 	
 
 ```r
-res <- cbind(expr.mn.fc, pvalue = apply(expr.mn.fc, 1, function(x) {t.test(log2(x[1:4]), log2(x[5:8]))$p.value}))
-head(res)
+exprdata_out <- cbind(exprdata_out, 
+                      pvalue = apply(exprdata_log, 1, function(x) {t.test(x[1:3], x[4:6])$p.value}))
+head(exprdata_out)
 ```
 
 When we are testing for potential differences between datasets, the incidence of false positives (in this case, peptides that are falsely called differentially expressed when they are not) will increase when we increase the amount of tests performed. It is therefore necessary to perform a multiple testing correction, which will adjust the individual p-value for each peptide while keeping the overall error rate (or false positive rate).
@@ -222,8 +231,8 @@ The ``p.adjust`` function harbours several methods to correct our pvalues. In th
 
 
 ```r
-res <- cbind(res, fdr = p.adjust(res$pvalue, method="BH"))
-head(res)
+exprdata_out <- cbind(exprdata_out, fdr = p.adjust(exprdata_out$pvalue, method="BH"))
+head(exprdata_out)
 ```
 
 >Q. Are the protein candidates you identified before, statistically significant? Hint: use ``res[res$fdr < 0.05, ]`` to display the significant proteins based on FDR.
@@ -232,16 +241,16 @@ To count the number of statistically significant changes, we can:
 
 
 ```r
-sum(res$pvalue < 0.05)
-sum(res$fdr < 0.05)
+sum(exprdata_out$pvalue < 0.05)
+sum(exprdata_out$fdr < 0.05)
 ```
 
 >Q. Why are there less statistically significant changes when we filter our data based on FDR?
 
-Save the results as a tab separated file:
+Save the results in an excel file
 
 ```r
-write.table(res, file="results.txt", col.names=NA, row.names=TRUE, sep="\t", quote=FALSE)
+write_xlsx(exprdata_out, "results2.xlsx")
 ```
 	
 ## Graphical representation of the data
@@ -252,30 +261,31 @@ First, we need to create a matrix with the data:
  
 
 ```r
-heatdata <- as.matrix(res[,1:8])
+heatdata <- as.matrix(exprdata_log)
 ```
 
 And then the heatmap:
 
 
 ```r
-heatmap(heatdata, Colv=NA, margins=c(10,5))
+heatmap(heatdata, Colv=NA, margins = c(7,5))
 ```
 
 ``Colv`` sets if we want to create a column dendrogram while ``margins`` sets a space between the text and the outer margin.
-
->Q. What can you say from this plot?
 	
-Now let's create another heatmap where we use only those peptides with a ``p-value <= 0.05``:
+Now let's create another heatmap where we use only those peptides with a ``fdr <= 0.05``:
 	
 
 ```r
-set <- res[res$fdr <= 0.05, 1:8]
-heatdata2 <- as.matrix(set[,1:8])
-heatmap(heatdata2, Colv=NA, margins=c(10,5))
+set <- exprdata_log[exprdata_out$fdr < 0.05, ]
+heatdata2 <- as.matrix(set)
+heatmap(heatdata2, Colv=NA, margins = c(7,5))
 ```
 
+>Q. What can you say about the distribution of significantly up-regulated and down-regulated proteins from this plot?
+
 You can save the plots by clicking on ``Export -> Save as Image``.
+
 
 ***
 
@@ -283,5 +293,5 @@ You can save the plots by clicking on ``Export -> Save as Image``.
 ### Home: [Bioinformatics 1](https://github.com/bcfgothenburg/VT21/wiki/Bioinformatics-1)
 ***
 
-_Modified by Jari Martikainen and Peidi Liu, 2019._
+_Modified by Jari Martikainen and Peidi Liu, 2021._
 _Developed by Arvid Sondén and Marcela Dávila, 2016_
