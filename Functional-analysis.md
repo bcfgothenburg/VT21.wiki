@@ -4,7 +4,7 @@ _Course: VT21 Bioinformatics 1 (SC00037)_
 **Whenever we end up with lists of proteins or genes, we would like to investigate 
 what are their functions and/or to which pathways they belong to, in other words do a functional analysis.**
 
->Your task is to try different tools for functional annotation using the DE proteins you obtained from the analysis of cells treated in a specific way compared to untreated cells.<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results.  encourage you to come up with hypothesis (ok with wild guesses here) that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. You might consider that gene expression seen can be due to both host defence and the parasite utilising and affecting the gene expression of the host to its advantage. (In this [paper](https://academic.oup.com/jid/article/214/11/1647/2518857) you will find some information about how the host might be utilized by parasite).<br><br> Option: If you prefer you can instead write a report that describes some of the tools and make a comparison highlighting your view of advantages and disadvantages with respective tool.
+>Your task is to try different tools for functional annotation using the DE proteins you obtained from the analysis of cells treated in a specific way compared to untreated cells.<br><br>Write a report where you shortly describe your results. Incorporate relevant graphical representations and describe what tools you used to get the results. We encourage you to come up with hypothesis that could explain the results from your analysis taking into account the gene ontology and pathways you identified. If you want, you are welcome to use article references, that could give support to your ideas. If you prefer you can instead write a report that describes some of the tools and make a comparison highlighting your view of advantages and disadvantages with respective tool.
 
 >>Answers to marked questions with a 'Q', are for you to explore different tools, you do not need to include them in the report, but we encourage you to try all tools listed. For your report you are welcome to try other options.
 
@@ -12,11 +12,11 @@ what are their functions and/or to which pathways they belong to, in other words
 Sort your list in some different ways to answer the questions below:
 > Q1. What is the name of the most significant differentially expressed protein?
 
-> Q2. What are the names of the most up- and down regulated proteins that are also significant? (for < 0.01)
+> Q2. What are the names of the most up- and down regulated proteins that are also significant? (fdr < 0.01)
 
 > Q3. Find out something about the function of the most downregulated protein. Use Uniprot https://www.uniprot.org/uniprot/.
 
-Go to [HPRD ](http://www.hprd.org) - Query and enter the protein names.
+Go to [HPRD ](http://www.hprd.org) - Query and enter the protein name
 
 > Q4. How many interactions do these genes have in HPRD?
 
