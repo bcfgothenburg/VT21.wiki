@@ -283,5 +283,5 @@ You can save the plots by clicking on ``Export -> Save as Image``.
 ### Home: [Bioinformatics 1](https://github.com/bcfgothenburg/VT21/wiki/Bioinformatics-1)
 ***
 
-_Modified by Jari Martikainen and Peidi Liu, 2021._
+_Modified by Jari Martikainen, 2021._
 _Developed by Arvid Sondén and Marcela Dávila, 2016_
