@@ -240,7 +240,7 @@ sum(exprdata_out$fdr < 0.05)
 Save the results in an excel file
 
 ```r
-write_xlsx(exprdata_out, "results2.xlsx")
+write_xlsx(exprdata_out, "results.xlsx")
 ```
 	
 ## Graphical representation of the data
