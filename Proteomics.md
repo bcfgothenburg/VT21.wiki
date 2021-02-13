@@ -83,7 +83,9 @@ hist(unlist(exprdata))
  
 If the data is skewed to the right it is a good idea to log-transform to get closer to a normal distribution as the T-test assumes data is normally distributed. The histogram below is an example of rightly skewed data:
 
-![](http://bolt.mph.ufl.edu/files/2012/07/images-mod1-histogram5.gif)
+<p align="center">
+  <img src="http://bolt.mph.ufl.edu/files/2012/07/images-mod1-histogram5.gif">
+</p>
 
 Save the plots by clicking on ``File -> Save as -> Image`` in R.
 
