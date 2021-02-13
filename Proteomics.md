@@ -183,14 +183,6 @@ Now let's compute the log2-fold change:
 exprdata_out <- exprdata_out %>% mutate(log2FC = log2(mean_Hypoxia/mean_Control))
 ```
 	
-Let's calculate the foldchanges for all the data and add them as a separate columns:
-
-
-```r
-expr.mn.fc <- cbind(expr.mn, Fold_change = foldchange(expr.mn$mean_plus, expr.mn$mean_minus))
-head(expr.mn.fc)
-```
-	
 For this example we are going to filter the data with log2-fold changes of ``+/-1``, but in principal you can use any threshold:
 
 
@@ -233,7 +225,7 @@ exprdata_out <- cbind(exprdata_out, fdr = p.adjust(exprdata_out$pvalue, method="
 head(exprdata_out)
 ```
 
->Q6. Are the protein candidates you identified before, statistically significant? Hint: use ``res[res$fdr < 0.05, ]`` to display the significant proteins based on FDR.
+>Q6. Are the protein candidates you identified before, statistically significant? Hint: use ``exprdata_out[exprdata_out$fdr < 0.05, ]`` to display the significant proteins based on FDR.
 
 To count the number of statistically significant changes, we can:
 
