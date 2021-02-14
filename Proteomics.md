@@ -29,7 +29,7 @@ library(readxl)
 library(writexl)
 ```
 
-If you do not have the packages pre-installed you can install them using `install("tidyverse")`, `install("readxl")` and `install("writexl")`. Do not forget to load the packages using the commands above.
+If you do not have the packages pre-installed you can install them using `install.package("PACKAGENAME")` where PACKAGENAME is replaced with the package you want to install. Do not forget to load the packages using the commands above.
 
 The next command, will read the data into a variable that we can then manipulate and analyze:
 
