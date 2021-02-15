@@ -12,7 +12,7 @@ what are their functions and/or to which pathways they belong to, in other words
 Sort your list in some different ways to answer the questions below:
 > Q1. What is the accession ID of the most significant differentially expressed protein?
 
-> Q2. What are the accession IDs of the most up- and down regulated proteins that are also significant? (fdr < 0.01)
+> Q2. What are the accession IDs of the most up- and down regulated proteins that are also significant? (fdr < 0.05)
 
 Go to Uniprot https://www.uniprot.org/uniprot/. Search for you most downregulated protein.
 > Q3. What is the full name of the protein? And what is its function?
@@ -111,14 +111,13 @@ In the detail panel you will se a sorted list with the most enriched pathways at
 
 [DAVID](https://david.ncifcrf.gov) is a Database for annotation, Visualization and Integrated Discovery. It provides a comprehensive set of functional annotation tools for any given gene list. you can identify enriched biological GO terms, visualize genes on BioCarta & KEGG pathway maps and convert gene identifiers from one type to another, among others.
 
-Use your significant genes (Ensembl_Gene IDs) and try the ``Functional Annotation``. Explore the different Annotation Summary Results.
+Use your significant proteins and try the ``Functional Annotation``. Explore the different Annotation Summary Results.
 
 Use DAVID default values and look at the ``Functional Annotation Clustering``.<br>
 Click at Help and Manual.
 > Q14. Can you find what information was used to make clusters?<br>
 > Q15. Do you find similar enriched GO terms as with other tools?<br>
-> Q16. Do you find any enriched KEGG pathway for disease?<br>
-> Q17. If so click on link to KEGG pathway. What is the disease and what genes were in your list? (blinking red) <br>
+> Q16. Do you find any enriched KEGG pathways?<br>
 
 
 ***
