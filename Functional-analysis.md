@@ -93,11 +93,10 @@ Besides the function of the genes annotated as GO terms, proteins and genes can 
 Go to the ``Analyze Data`` page and paste your list of significant proteins. 
 In the detail panel you will se a sorted list with the most enriched pathways at top. Click on one of them and see to the left how this pathway is placed in the hierarchy of pathways. Now click at the node representating the most enriched pathway in the pathway panel to get a more detailed picture. 
 
-> Q11. Zoom in to check what proteins were in your submitted set? (in most enriched pathway) 
+> Q11. Can you find which of your proteins are in the most enriched pathway?
 
-> Q12. Take picture for download that shows some of your submitted proteins. 
+> Q12. Take a picture for download that shows an illustration of your most enriched pathway. 
 
-> Q13. Look in the hierarchy panel. Click at the closest blue icon to get a higher level overview. Download picture. 
 
 
 
@@ -115,9 +114,9 @@ Use your significant proteins and try the ``Functional Annotation``. Explore the
 
 Use DAVID default values and look at the ``Functional Annotation Clustering``.<br>
 Click at Help and Manual.
-> Q14. Can you find what information was used to make clusters?<br>
-> Q15. Do you find similar enriched GO terms as with other tools?<br>
-> Q16. Do you find any enriched KEGG pathways?<br>
+> Q13. Can you find what information was used to make clusters?<br>
+> Q14. Do you find similar enriched GO terms as with other tools?<br>
+> Q15. Do you find any enriched KEGG pathways?<br>
 
 
 ***
