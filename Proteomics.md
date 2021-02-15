@@ -19,7 +19,7 @@ Let's read the data into ``R`` so we can process it.
 
 Start ``RStudio``. 
 
-Select the directory where you have stored your data: ``Session -> Set working directory -> Choose Directory``  and point where you have your text file stored.
+Select the directory where you have stored your data in th menu: ``Session -> Set working directory -> Choose Directory``  and point where you have your text file stored.
 
 Load the `tidyverse`, `readxl` and `writexl` packages
 
