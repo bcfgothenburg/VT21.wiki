@@ -274,7 +274,7 @@ heatdata2 <- as.matrix(set)
 heatmap(heatdata2, Colv=NA, margins = c(7,5))
 ```
 
->Q8. What can you say about the distribution of significantly up-regulated and down-regulated proteins from this plot?
+>Q8. What can you say about the distribution of number of significantly up-regulated and down-regulated proteins from this plot?
 
 You can save the plots by clicking on ``Export -> Save as Image``.
 
