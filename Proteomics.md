@@ -227,7 +227,7 @@ exprdata_out <- cbind(exprdata_out, fdr = p.adjust(exprdata_out$pvalue, method="
 head(exprdata_out)
 ```
 
->Q6. Are the protein candidates you identified before, statistically significant? Hint: use ``exprdata_out[exprdata_out$fdr < 0.05 & abs(exprdata_out$log2FC)>1, ]`` to display the significant proteins based on FDR < 0.05 and |log2FC|>1.
+>Q6. Are the protein candidates you identified before, statistically significant? Hint: use ``exprdata_out[abs(exprdata_out$log2FC)>1, ]`` to display the proteins and look at the fdr-values.
 
 To count the number of statistically significant changes, we can:
 
