@@ -40,7 +40,7 @@ Zooma ut så mycket så att du ser hela genen.
 
 > Q7. Hur många exoner har den här genen?
 
-Leta i vänster kanten efter ``“Cons 100 Verts”``. 
+Leta i vänster kanten efter ``“100 Vert. Cons”``. 
 
 > Q8. Kan du säga vilken del av genen som är mest lik, d.v.s. konserverad mellan arter?
 
