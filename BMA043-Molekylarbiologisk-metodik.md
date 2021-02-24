@@ -155,7 +155,7 @@ Använd sedan ``Tools – In Silico PCR`` och klistra in både forward (left) oc
 -->
 
 ***
-### [Home](https://github.com/bcfgothenburg/VT20/wiki)
+### [Home](https://github.com/bcfgothenburg/VT21/wiki)
 ***
 
 _Modified by Marcela Dávila, 2020._ 
