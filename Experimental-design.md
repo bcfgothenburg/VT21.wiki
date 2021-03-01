@@ -5,6 +5,6 @@
 * [Power and Sample Size](https://github.com/bcfgothenburg/VT21/wiki/ExpDesign-IV:-Power-Sample-Size) 
 
 ***
-### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming)
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming)
 ***
 _Developed by Malin Östensson_
