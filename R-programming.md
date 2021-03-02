@@ -10,4 +10,4 @@ Exercises for the course:
   * [Statistics in R](https://github.com/bcfgothenburg/VT21/wiki/Statistics-in-R) 
   * [Visualization](https://github.com/bcfgothenburg/VT21/wiki/Visualization) 
   * [If You Have Time: Tidyverse Exercise](https://github.com/bcfgothenburg/VT21/wiki/Tidyverse) 
-  * [Exam Home Assignment](https://github.com/bcfgothenburg/VT21/wiki/Exam-Home-assignment) 
+  
