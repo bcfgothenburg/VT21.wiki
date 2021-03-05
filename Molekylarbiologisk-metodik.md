@@ -1,7 +1,9 @@
 _BMA043 Molekylärbiologisk metodik VT21_
 
 ***
-[Lecture TBP](https://github.com/bcfgothenburg/VT21)
+[Föreläsning](https://github.com/bcfgothenburg/VT21/blob/main/BMA_2021_Bioinformatik.pdf)
+[Facit till övningar]()
+
 ***
 
 ## Laboration Bioinformatik 
