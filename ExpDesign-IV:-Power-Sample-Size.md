@@ -58,7 +58,7 @@ ES.anova.oneway(data=tmp)
 
 9.  We can also calculate power for a Linear Regression model. Below is
     a summary of a Linear regression of the `PimaIndiansDiabetes`
-    dataset. Here the effect size is \`f2=R<sup>2</sup>/(1-R<sup>2).
+    dataset. Here the effect size is f2=R<sup>2</sup>/(1-R<sup>2</sup>).
     
     1.  Look at the summary of these results and calculate `f2`
     2.  Use the `f2` value and calculate the power for this analysis.
