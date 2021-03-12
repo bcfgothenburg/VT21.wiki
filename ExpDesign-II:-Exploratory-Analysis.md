@@ -58,7 +58,7 @@ PL <- ...
 #### Boxplots
 
 A boxplot can be used to compare summary statistics between a number of
-groups. The `boxplot()` function shows the mean, upper and lower 25% and
+groups. The `boxplot()` function shows the median, upper and lower 25% and
 the “extremes” (usually the min and max values unless there are
 outliers). The `boxplot()` function takes a data frame as input.
 
