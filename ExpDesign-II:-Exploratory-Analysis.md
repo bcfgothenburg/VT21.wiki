@@ -40,7 +40,7 @@ PL <- ...
     3.  `xlab=""` to not get a label under the x-axis.
 
 5.  Add the density functions SL, PW and PL to the same plot using the
-    `points()` function together with the `type="l"` argument. You can
+    `points()` function. You can
     also use the col argument to give the different lines different
     colors.
 
