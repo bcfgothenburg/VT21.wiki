@@ -3,7 +3,7 @@
 * [Contingency tables](https://github.com/bcfgothenburg/VT21/wiki/Statistics-III:-Contingency-tables) 
 * [Linear Regression](https://github.com/bcfgothenburg/VT21/wiki/Statistics-IV:-Linear-Regression) 
 * [Logistic Regression](https://github.com/bcfgothenburg/VT21/wiki/Statistics-V:-Logistic-Regression) 
-* [If you have time: Survival Analysis](https://github.com/bcfgothenburg/VT21/wiki/Statistics-VI:-Survival-Analysis)
+* [If you have time: Survival Analysis](https://github.com/bcfgothenburg/VT21/wiki/If-you-have-time:-Survival-Analysis)
 
 ***
 ### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
