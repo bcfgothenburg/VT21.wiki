@@ -24,6 +24,6 @@ The output from the `glm()` function gives effect estimates of log odds. Often w
 
 
 ***
-### Next: [Survival Analysis](https://github.com/bcfgothenburg/VT21/wiki/Statistics-VI:-Survival-Analysis)
+### Next: [If you have time: Survival Analysis](https://github.com/bcfgothenburg/VT21/wiki/If-you-have-time:-Survival-Analysis)
 ### Prev: [Linear Regression](https://github.com/bcfgothenburg/VT21/wiki/Statistics-IV:-Linear-Regression) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
