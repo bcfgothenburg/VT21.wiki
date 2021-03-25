@@ -81,12 +81,12 @@ Q22. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapie
 Q23. What is the most used word in **``science.txt``**?
 
 ***
-### Next: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/HT20/wiki/Unix-III:-Warm-up-exercises) 
-### Previous: [Unix I: Command line first steps](https://github.com/bcfgothenburg/HT20/wiki/Unix-I:-Command-line-first-steps) 
+### Next: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
+### Previous: [Unix I: Command line first steps](https://github.com/bcfgothenburg/VT21/wiki/Unix-I:-Command-line-first-steps) 
 ***
 
 _Developed by Katarina Truvé, 2018._
-_Modified by Marcela Dávila, 2019._)_
+_Modified by Marcela Dávila, 2019._
 
 ***
 
