@@ -234,7 +234,7 @@ Now you should not get any error!. Nothing is happening though, since our file i
 
 ***
 ### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/VT21/wiki/Unix-II:-Some-basic-commands) 
-### Home: [Unix with applications to next generation sequencing data](https://github.com/bcfgothenburg/VT21/wiki/Unix-with-applications-to-next-generation-sequencing-data) 
+### Home: [Unix applied to genomic data](https://github.com/bcfgothenburg/VT21/wiki/Unix-applied-to-genomic-data) 
 ***
 
 _Modified by Marcela Dávila, 2018._
