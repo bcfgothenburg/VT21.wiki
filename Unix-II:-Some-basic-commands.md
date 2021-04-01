@@ -80,6 +80,64 @@ Q22. Select all ``UTR`` regions from the ``ADK`` gene that are in **``Homo_sapie
 
 Q23. What is the most used word in **``science.txt``**?
 
+## awk
+
+<SA exercises>
+
+
+
+For the following exercises you will be using **``organisms_mtx.tsv``**. Inspect the file, each row is an organism and "how much" it has been found in different samples (columns). Try to use ``awk`` as much as you can to answer the following:
+
+Q. What are the dimensions of the table?
+
+Q. Display the name of the organism and samples G_261 and S118.  _NOTE: the names of the organisms are separated by spaces, so don't forget to specify the input separator as TAB, otherwise awk will also take the spaces as separators and the columns will be shifted._
+
+Q. From the previous output, calculate the ratio between these 2 samples. First add "1" to each column, so when calculating ratios we don't have a problem when dividing by zero (this is the pseudocount method). Divide these values and displaying it as a fourth column. Separate each column by a tab and save the result to a file.
+
+Using the file you just created answer the following:
+
+Q. How many organisms are equally expressed in G_261 and S118?
+
+Q. How many organisms have a ratio of 30 or more?
+
+Q. How many Lactobacillus have a ration of 0,5 or less?
+
+
+
+Now inspect **``IgG_mutations.txt``**. This is a file where mutations (row) of different samples in different regions of Ig (CDR1, CDR2, FR2 and FR3) are summarized. Try to use ``awk`` as much as possible to answer the following:
+
+Q. How many mutations in FR2 are found?
+
+Q. Are there any positions where the Serine is changed to Glycine?
+
+Q. Inspecting the previous result, there are some positions that do not have any mutations, what is the command (using ``awk``) to remove those lines?
+
+Sometimes the expressions can be really long! specially when handling a lot of columns. To reduce typing a lot of code, we can use more complex expressions. In this case, an alternative approach would be to sum up the number of mutations for each row and remove the ones that sum up to cero.
+If you google a specific task, in this case "awk sum rows" you will get suggestions on how to achieve this. One of these suggestions is:
+
+```
+awk '{ for(i=1; i<=NF;i++) j+=$i; print j; j=0 }' data
+```
+It may be difficult to read the code in one line, so we can re-arrange it vertically:
+
+```
+awk '{ 
+     for(i=1; i<=NF;i++) 
+         j+=$i; 
+     print j; 
+     j=0 }' data
+```
+
+The ``for loop`` will help us to repeat an action: in this case adding the values of a row, for each one of the rows.
+It will start adding at position ``i`` (in this case column one, ``i=1``), until the last column (in this case 7, ``i<=NF``). 
+Every time a column is added, it will be stored in the variable ``j`` (``j+=$i``).
+The final sum for each row will be then printed (``print j``).
+Once it's done adding each value and printing the result, ``j`` is set to cero (``j=0``), so we do not carry its value when we calculate the sum for the next row.
+
+Q. Try to use this expression to filter the rows where the sum of the mutations equals cero.
+
+
+
 ***
 ### Next: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
 ### Previous: [Unix I: Command line first steps](https://github.com/bcfgothenburg/VT21/wiki/Unix-I:-Command-line-first-steps) 
@@ -87,6 +145,7 @@ Q23. What is the most used word in **``science.txt``**?
 
 _Developed by Katarina Truvé, 2018._
 _Modified by Marcela Dávila, 2019._
+_Modified by Sanna Abrahamsson and Marcela Dávila, 2021._
 
 ***
 
