@@ -12,15 +12,15 @@ Copy ``Samples.vcf.tar.gz`` from ``/home/marcela/unix/files`` and *untar* it. Yo
 
 Inspect the ``S1.vcf`` file and answer: 
 
->**Q1. How many SNPs do you have per chromosome? Add the command line you used**
+>**Q1. How many SNPs do you have per chromosome?**
 
->**Q2. Are there any insertions or deletions? If so, how many? Add the command line you used**
+>**Q2. Are there any insertions or deletions?**
 
 The 7th column (FILTER) in a VCF file indicates which SNPs have passed certain thresholds
 (if you ``grep FILTER``
 on your VCF file, you can see which filters have been used)
 
->**Q3. How many SNPs have passed all these filters? Add the command line you used**
+>**Q3. How many SNPs have passed all these filters?**
 
 The 10th column in a VCF file, has information about the predicted genotype of the mutation:
 
@@ -39,55 +39,75 @@ including only the following columns: ``CHROM, POS, REF and ALT``, so it looks l
  chr1    723891  G       C
 ```
 
-Sometimes we have a lot of samples to process in the same way. In this cases, we can use a *for-loop* to speed up things:
+Process all the other sample in the same way,using a *for-loop*. As a reminder:
 
 ```
     for i in S*vcf
-        do grep '#' -v $i |grep "1/1" |cut -f-2,4,5 > $i.pass.homozygous.vcf
+        do _your code here_
     done
 ```
+<!--    do grep '#' -v $i |grep "1/1" |cut -f-2,4,5 > $i.pass.homozygous.vcf-->
 
-Try this expression, understanding what it is doing.
+>**Q4. How many confident homozygous SNPs in chr14 are found in each sample? Are there any SNPs found across all samples? If so, how many?**
 
->**Q4. How many confident homozygous SNPs in chr14 are found in each sample? Are there any SNPs found across all samples? If so, how many? Add the command line you used**
+Create a tarball of the you have created.
 
-It is common to share this lists among your peers. So let's practice to pack and compress the files you have created:
-
-```
+<!--
 tar -cvzf SNP_pass_homozygous.tar.gz *pass.homozygous.vcf 
-```
 >**Q5. What does _-cvzf_ mean? How many times was the file compressed? Add the command line you used**
+-->
 
 Keep working with ``S1.vcf``. A common next step is to annotate our candidate SNPs to give priority to those
 SNPs in coding regions, especially those which nucleotide changes make an  impact the aminoacid
-composition of the protein. As usual, we need to modify our file to get the correct format to use
-for the annotation. We will use the [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) package to annotate the SNPs.
+composition of the protein. We will use the [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) package to annotate the SNPs, which runs as a standalone application where standard Perl modules are installed.
 
-First use ``/home/marcela/bin/convert2annovar.pl`` and convert your ``vcf`` file to ``annovar`` format.
-Use the following arguments:
-
-```
- * format: vcf4
- * filter: pass
- * coverage: 50
-```
-
-Now, annotate the output file with ``/home/marcela/bin/table_annovar.pl`` using the following settings:
+* Download and untar the software from ``http://www.openbioinformatics.org/annovar/download/0wgxR2rIVP/annovar.latest.tar.gz``. _Hint: use wget_.
+* Go into the newly created ``annovar`` directory. You will see different executables perl scripts and the ``humandb`` directory that has several databases. 
+* To run ``annovar`` via the command line without having to type the absolute path, open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
- * database-location:         /home/marcela/bin/humandb/
- * buildver:                  hg19
- * protocol:                  refGene
- * operation:                 g
+export PATH=/home/path_to_annovar_installation:$PATH
+```
+
+* Save the document and close it
+* Run this command to excute the export command you just added:
+
+```
+source ~/.bash_profile
+```
+
+As usual, we need to modify our file to get the correct format to use
+for the annotation. 
+
+First use ``convert2annovar.pl`` and convert your ``vcf`` file to ``annovar`` format. If you run ``convert2annovar.pl``  you will get help on how to run the tool. For this exercise use the following arguments:
+
+```
+ --format     vcf4
+ --filter     pass
+ --coverage   50
+ --outfile    S1.annovar
+```
+
+Now, annotate the output file with ``table_annovar.pl`` using the following settings:
+
+```
+ -database-location         humandb/
+ -buildver                  hg19
+ -protocol                  refGene
+ -operation                 g
 ```
 
 Don't forget to understand what these options mean!
 
-Several files will be created. For this exercise focus on the one with
+Several files will be created. For this exercise, focus on the one with
 extension ``annovar.hg19_multianno.txt``. Have a look at the file, if you need more
 info to understand it, go to the ANNOVAR [webpage](http://annovar.openbioinformatics.org/en/latest/user-guide/startup/).
 
->**Q6. What are the top most mutated genes in ``S1`` that harbor aminoacid changes? Add the command line you used**
+>**Q5. What are the top most mutated genes in ``S1`` that harbor aminoacid changes?**
+
+Repeat the same annotation for the other ``vcf`` files. Try to use a ``for loop``.
+
+>**Q6. Where do you find the largest amount of mutations with respect to their genomic location? How many non-synonymous mutations are shared across all samples?**
 
 ***
 ### Next: [Unix VIII: Attempt of murder?](https://github.com/bcfgothenburg/VT21/wiki/Unix-VIII:-Attempt-of-murder%3F) 
