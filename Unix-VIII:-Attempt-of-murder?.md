@@ -121,4 +121,5 @@ Save the modified sequences into a file and run again ``clustalw2``. Open the co
 
 ***
 
-Developed by Marcela Dávila, 2018.
+_Developed by Marcela Dávila, 2018._
+_Modified by Marcela Dávila, 2021._
