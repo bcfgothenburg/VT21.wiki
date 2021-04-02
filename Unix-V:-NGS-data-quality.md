@@ -61,7 +61,7 @@ Run ``fastQC`` on the filtered files and compare their quality to the quality of
 
 ***
 ### Next: [Unix VI: Comparing two quantification methods](https://github.com/bcfgothenburg/VT21/wiki/Unix-VI:-Comparing-two-quantification-methods) 
-### Previous: [Unix IV: Sequence bioinformatics](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Sequence-bioinformatics) 
+### Previous: [Unix IV: Identifying homologous sequences of a SARS-Cov protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
 
 ***
 
