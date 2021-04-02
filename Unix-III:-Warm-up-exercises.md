@@ -108,7 +108,7 @@ How many regions per chromosome were targeted? Make sure to order the data showi
 
 ***
 
-### Next: [Unix IV: Sequence bioinformatics](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Sequence-bioinformatics) 
+### Next: [Unix IV: Identifying homologous sequences of a SARS-Cov protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
 ### Previous: [Unix II: Some basic commands](https://github.com/bcfgothenburg/VT21/wiki/Unix-II:-Some-basic-commands) 
 
 
