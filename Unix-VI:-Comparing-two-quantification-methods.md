@@ -20,7 +20,11 @@ Instead, copy the alignment file ``Fly.sam.gz`` from ``/home/marcela/unix/files/
 
 The ``SAM`` format harbors information on where and how each read is mapped in relation to the genome. [Here](https://genome.sph.umich.edu/wiki/SAM) is more complete explanation of the SAM format. Have look at it!
 
->**Q2. How many reads are mapped to the chromosome `3R`? Add the command line you used**
+>**Q2. How many reads are mapped to the chromosome `3R`?**
+<!--
+awk '$3 ~ /chr3R/ {print $0}' Fly.sam| wc -l
+3767531
+-->
 
 The next step is to compress this data type into a BAM file, the binary format of SAM. For that we will be using [samtools](http://www.htslib.org/doc/samtools.html), a set of tools to manipulate alignments:
 
@@ -30,39 +34,87 @@ samtools view -Sb --threads 8 Fly.sam | samtools sort -o Fly.sort.bam - --thread
 
 >**Q3. What does this cmd line mean?**
 
-Now we need to count how many reads lie within each gene, so we can quantify their expression level. There are of course, several ways/algorithms that count the number of reads mapped to a specific gene. In this exercise we compare two different counting approaches: ``A`` and ``B`` (How these algorithms work is out of the scope of this course, but ask if you want to know more!).
-
-Would the different algorithms give similar results? Let's look at the top 50 most expressed genes.
-
-Copy the output files from the two approaches: ``Fly_A.counts`` and ``Fly_B.counts`` from ``/home/marcela/unix/files/``, if you don't have them already. You will see they are in different formats. The last column in both files are the counts. 
-
-``Fly_A.counts``:
+To use other tools on our alignment file, we also need to index it, run the following:
 
 ```
-128up           1300
-14-3-3epsilon   69038
-Buffy           2
-Burs            0
-C15             0
-C1GalTA         558
-```
+samtools index Fly.sort.bam
+``` 
 
-``Fly_B.counts``:
+Now let's calculate some statistics. Run ``idxstats``, a tool that reports alignment summary statistics:
 
 ```
-chr2L   8387891    8388804 + CG13384      24
-chr2L   16776850  16777439 + Mhc          25
-chr2L   3145528    3145848 - CG12400       7
-chr2L   6291245    6291684 + Ddr           0
-chr2L   9436929    9437227 + RpS28-like    0
-chr2L   10485538  10485790 - CG7456      102
+samtools idxstats Fly.sort.bam
 ```
 
-One way to compare the lists is to have them in the same format. Reformat ``Fly_B.counts`` so you have it in the same format as ``Fly_A.counts``.
+The column names are: ``reference sequence name``, ``sequence length``, ``# mapped read-segments`` and ``# unmapped read-segments``.
 
-Select the top 50 most expressed genes for each approach.
+>**Q4. Are the number of mapped reads in `3R` the same as you got in Q2?**
 
->**Q4. How many highly covered genes are shared by the two methods? Hint: use ``comm``.Add the command line you used**
+<!--
+chr2L   23513712        2219366 177019
+chr2R   25286936        2783851 237911
+chr3L   28110227        2580786 192824
+chr3R   32079331        3497874 269657
+chr4    1348131 94890   9328
+chrM    19524   12110   974
+chrX    23542271        3000862 174326
+chrY    3667352 6794    98
+*       0       0       383604
+-->
+
+Now we need to count how many reads lie within each gene, so we can quantify their expression level. There are of course, several ways/algorithms that count the number of reads mapped to a specific gene. In this exercise we compare two different counting approaches: [htseq](https://htseq.readthedocs.io/en/release_0.11.1/count.html#usage) and [featureCounts](http://bioinf.wehi.edu.au/featureCounts/). How these algorithms work is out of the scope of this course, but ask if you want to know more!.
+
+Let's install ``featureCounts`` that is part of the [Subread package](http://subread.sourceforge.net/), a high-performance read alignment, quantification and mutation discovery tool.
+
+ * Download and untar the software from ``https://sourceforge.net/projects/subread/files/subread-2.0.2/subread-2.0.2-source.tar.gz``. _Hint_: use ``wget``.
+
+<!--
+ wget https://sourceforge.net/projects/subread/files/subread-2.0.2/subread-2.0.2-source.tar.gz
+tar xvzf subread-2.0.2-source.tar.gz
+-->
+
+* Go into the newly created ``subread`` directory and have a look at the README file, where the installation steps are listed. 
+* Following the installation steps, go into the ``src`` directory
+* Run the following command to make the installation:
+
+```
+make -f Makefile.Linux
+```
+
+Have a look under the ``bin`` directoy, you should see ``featureCounts`` as an executable program along with other programs.
+
+* To run ``featureCounts`` via the command line without having to type the absolute path, open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
+
+```
+export PATH=/home/path_to_featureCounts_installation/bin:$PATH
+```
+* Save the document and close it
+* Run this command to excute the export command you just added:
+
+```
+source ~/.bash_profile
+```
+
+Typing ``featureCounts`` will give you information on how to run the tool. For this exercise use ``Fly.sort.bam`` alignment file with the following arguments:
+
+```
+-a                  Name of an annotation file copy the ``genes.gtf`` file from ``/home/marcela/unix/files/`` 
+-o                  Name of output file, use Fly.featureCounts
+-p                  Specifying the alignment file contains paired-end reads
+--countReadPairs    To count fragments, instead of reads
+```
+
+<!--subread-2.0.2-source/bin/featureCounts -a genes.gtf -o fly_fc -p  Fly.sort.bam-->
+
+Have a look at the output file.
+
+The quantification with ``htseq`` take some time!, so we calculate it for you. Copy the ``Fly.htseq`` file and explore it.
+
+Would the different algorithms give similar results? One way to answer this is by comparing the top 50 most expressed genes. To do this we need to have them in the same format. 
+
+Reformat ``Fly.featureCounts`` so you have it in the same format as ``Fly.htseq`` and select the top 50 most expressed genes for each approach.
+
+>**Q5. How many highly covered genes are shared by the two methods? Hint: use ``comm``**
 
 
  
@@ -76,3 +128,4 @@ Select the top 50 most expressed genes for each approach.
 ***
 
 _Developed by Marcela Dávila, 2018._
+_Modified by Marcela Dávila, 2021._
