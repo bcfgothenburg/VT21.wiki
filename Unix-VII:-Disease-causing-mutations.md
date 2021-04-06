@@ -39,7 +39,7 @@ including only the following columns: ``CHROM, POS, REF and ALT``, so it looks l
  chr1    723891  G       C
 ```
 
-Process all the other sample in the same way,using a *for-loop*. As a reminder:
+Process all the other sample in the same way, using a ``for loop``. As a reminder:
 
 ```
     for i in S*vcf
@@ -50,7 +50,7 @@ Process all the other sample in the same way,using a *for-loop*. As a reminder:
 
 >**Q4. How many confident homozygous SNPs in chr14 are found in each sample? Are there any SNPs found across all samples? If so, how many?**
 
-Create a tarball of the you have created.
+Create a tarball of the files you have created.
 
 <!--
 tar -cvzf SNP_pass_homozygous.tar.gz *pass.homozygous.vcf 
@@ -62,15 +62,15 @@ SNPs in coding regions, especially those which nucleotide changes make an  impac
 composition of the protein. We will use the [ANNOVAR](http://annovar.openbioinformatics.org/en/latest/) package to annotate the SNPs, which runs as a standalone application where standard Perl modules are installed.
 
 * Download and untar the software from ``http://www.openbioinformatics.org/annovar/download/0wgxR2rIVP/annovar.latest.tar.gz``. _Hint: use wget_.
-* Go into the newly created ``annovar`` directory. You will see different executables perl scripts and the ``humandb`` directory that has several databases. 
-* To run ``annovar`` via the command line without having to type the absolute path, open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
+* Go into the newly created ``annovar`` directory. You will see different executable perl scripts and the ``humandb`` directory that has several databases. 
+* To run ``annovar`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_annovar_installation:$PATH
 ```
 
 * Save the document and close it
-* Run this command to excute the export command you just added:
+* Run this command to execute the export command you just added:
 
 ```
 source ~/.bash_profile
@@ -82,19 +82,19 @@ for the annotation.
 First use ``convert2annovar.pl`` and convert your ``vcf`` file to ``annovar`` format. If you run ``convert2annovar.pl``  you will get help on how to run the tool. For this exercise use the following arguments:
 
 ```
- --format     vcf4
- --filter     pass
- --coverage   50
- --outfile    S1.annovar
+ * format     input format, in our case vcf4 (you can see this in the first line of any VCF file)
+ * filter     output variants with this filter, use pass
+ * coverage   read coverage threshold in pileup file, use 50
+ * outfile    S1.annovar
 ```
 
 Now, annotate the output file with ``table_annovar.pl`` using the following settings:
 
 ```
- -database-location         humandb/
- -buildver                  hg19
- -protocol                  refGene
- -operation                 g
+ * database-location         humandb/
+ * buildver                  genome build version, use hg19
+ * protocol                  comma-delimited string specifying database protocol, use refGene
+ * operation                 comma-delimited string specifying type of operation, use g
 ```
 
 Don't forget to understand what these options mean!
