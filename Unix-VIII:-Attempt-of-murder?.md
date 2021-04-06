@@ -62,7 +62,7 @@ Have a look under the ``bin`` directory, you should see ``clustalw2`` as an exec
 export PATH=/home/path_to_clustalw2_installation/bin:$PATH
 
 * Save the document and close it
-* Run this command to excute the export command you just added:
+* Run this command to execute the export command you just added:
 
 ```
 source ~/.bash_profile
@@ -83,15 +83,44 @@ Once you have run the tool, you will get an alignment file: ``rt.aln``. Have a l
 
 >**Q2. What can you conclude from this result?**
 
-To make this easier let's look at the data in a more graphic way. In this case, we will use ``figtree``:
+To make this easier let's look at the data in a more graphic way. In this case, we will use [``figtree``](http://tree.bio.ed.ac.uk/software/figtree/). Download the compiled binaries using ``wget``  on ``https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree_v1.4.4.tgz``. Uncompress the file and go into the newly uncompressed directory. Check how to install the program by looking at the README file.
+
+As you may noticed, we do not need to do any compilation, the executable is already available and _almost_ ready to use. Following the instructions of the README file, we just need to __execute the "figtree" shell script__. 
+
+Go to the ``bin`` directory, there is a file called ``figtree``. As first glance we may think this is the program to be used. Make it executable, using ``chmod``, and run it by typing:
 
 ```
-java -jar /home/marcela/bin/figtree.jar &
+./figtree
 ```
 
-Open the dendogram: ``rt.dnd`` within FigTree. Now you have a phylogenetic representation of the analyzed samples (how they are related genetically). 
+You will get an access error for the ``lib/figtree.jar``. To understand this error, display the content of ``figtree``. Indeed, it is a script but it is not the actual program. 
 
->**Q3. What can you conclude from this phylogenetic tree?**
+>**Q3. What is this script for? where is the ``figtree`` executable?**
+
+Once you have located the executable, run the program:
+
+```
+java -jar [location_to_the_program] &
+```
+_Note: remember to make it executable (chmod)_
+
+To make this program available wherever you are, let's create an ``alias``. 
+* Open your ``.bashrc``
+* Type: alias run_figtree='java -jar /home/path_to_the_jar_file/figtree.jar &'
+* Save the file
+* Source the file: ``source .bashrc``
+
+Now you can type ``run_figtree`` and the application will automatically open.
+
+<!--
+wget https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree_v1.4.4.tgz
+tar xvzf FigTree_v1.4.4.tgz
+-->
+
+
+Back to the practical, within ``figree`` open the dendogram: ``rt.dnd``. Now you have a phylogenetic representation of the analyzed samples (how they are related genetically). 
+
+>**Q4. What can you conclude from this phylogenetic tree?**
 
 It is still a little difficult to interpret due to the sample names. Modify the name of the sequences in the original file (``rt.fa``), from:
 
@@ -110,7 +139,7 @@ to:
 
 Save the modified sequences into a file and run again ``clustalw2``. Open the corresponding dendogram in ``FigTree``.
 
->**Q4. Is there any evidence that the defendant was guilty?**
+>**Q5. Is there any evidence that the defendant was guilty?**
 
 
 ***
