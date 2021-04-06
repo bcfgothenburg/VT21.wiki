@@ -34,15 +34,19 @@ If we say that sequences with more than 20 consecutive ``#``'s are bad quality r
 To inspect the overall quality of the sequences,
 we will use [FastQC]( http://www.bioinformatics.babraham.ac.uk/projects/fastqc/), a quality control application for high throughput sequence data. To install it:
 
-* Download the program from ``https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.9.zip use`` using ``wget``
+* Download the program from ``https://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.11.9.zip`` using ``wget``
 * Uncompress it using ``unzip``
 * Go into the newly ``FastQC`` folder
-* Have a look at the ``INSTALLATION.txt`` file. 
+* Have a look at the ``INSTALLATION`` file. 
 
-To run the program just follow the instructions under ``Running FastQC Interactively`` under the ``Linux`` section. This will open the interactive version of the program. Now that we know it runs, close the window. We will be using the non-interactive version. First let's create an ``alias`` for this tool in our ``~/.bash_profile``, so you can use it wherever you are.
+To run the program just follow the instructions under ``Running FastQC Interactively`` under the ``Linux`` section. This will open the interactive version of the program. 
 
-* Open your ~/.bash_profile with a text editor
-* Type: alias run_fastqc='/home/path_to_the_fastqc_folder/fastqc'
+Now that we know it runs, close the window. We will be using the non-interactive version. 
+
+First let's create an ``alias`` for this tool in our ``~/.bash_profile``, so you can use it wherever you are.
+
+* Open your ``~/.bash_profile`` with a text editor
+* Type: ``alias run_fastqc='/home/path_to_the_fastqc_folder/fastqc'``
 * Save the file and close it
 * Source the file: ``source .bashrc``
 
@@ -52,7 +56,7 @@ To know how to use the tool run:
 run_fastqc -h 
 ```
 
-For this exercise, run ``fastqc`` as indicated in the SYNOPSIS, with no extra flags, where the _seqfile1_ is the ``Fly_R1.fastq.gz`` and _seqfile2_ is ``Fly_R2.fastq.gz``
+For this exercise, run ``fastqc`` as indicated in the _SYNOPSIS_, with no extra flags, where the _seqfile1_ is the ``Fly_R1.fastq.gz`` and _seqfile2_ is ``Fly_R2.fastq.gz``
 
 ```
 run_fastqc seqfile1 seqfile2 .. seqfileN
@@ -69,9 +73,9 @@ There are different programs to filter our data based on quality. One of them is
 * Download ``https://github.com/FelixKrueger/TrimGalore/archive/refs/tags/0.6.6.tar.gz``
 * Untar it
 * Go into the uncompressed ``TrimGalore`` folder
-* Have a look at the README file. As you can see, this program needs ``cutadapt``, a program that removes adapter sequences and ``fastqc``, the program you just installed. Go ahead and check they are available by typing the code in the README file. Since the tool is already an executable program, we just need to add it to our ``.bashrc``
+* Have a look at the ``README`` file. As you can see, this program needs [``cutadapt``](https://cutadapt.readthedocs.io/en/stable/), a program that removes adapter sequences and ``fastqc``, the program you just installed. Go ahead and check they are available by typing the code in the ``README`` file. Since the tool is already an executable program, we just need to add it to our ``.bashrc`` so we can access it from anywhere.
 
-* Open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
+* Open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_featureCounts_installation/bin
@@ -107,7 +111,7 @@ As a comparison, let's filter the sequences with ``fastq_quality_filter``, a pro
   * Verbose (to get a report)
 ```
 
->**Q5. How many sequences were removed?
+>**Q5. How many sequences were removed?**
 
 Run ``run_fastqc`` on the filtered files.
 
