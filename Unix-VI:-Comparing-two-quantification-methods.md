@@ -81,24 +81,24 @@ tar xvzf subread-2.0.2-source.tar.gz
 make -f Makefile.Linux
 ```
 
-Have a look under the ``bin`` directoy, you should see ``featureCounts`` as an executable program along with other programs.
+Have a look under the ``bin`` directory, you should see ``featureCounts`` as an executable program along with other programs.
 
-* To run ``featureCounts`` via the command line without having to type the absolute path, open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``featureCounts`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_featureCounts_installation/bin:$PATH
 ```
 * Save the document and close it
-* Run this command to excute the export command you just added:
+* Run this command to execute the export command you just added:
 
 ```
 source ~/.bash_profile
 ```
 
-Typing ``featureCounts`` will give you information on how to run the tool. For this exercise use ``Fly.sort.bam`` alignment file with the following arguments:
+Typing ``featureCounts`` will give you information on how to run the tool. For this exercise copy the ``genes.gtf`` file from ``/home/marcela/unix/files/``, this file contains the list of genes in ``gtf`` format. Then use the ``Fly.sort.bam`` alignment file as input together with the following arguments:
 
 ```
--a                  Name of an annotation file copy the ``genes.gtf`` file from ``/home/marcela/unix/files/`` 
+-a                  Name of an annotation file: genes.gtf 
 -o                  Name of output file, use Fly.featureCounts
 -p                  Specifying the alignment file contains paired-end reads
 --countReadPairs    To count fragments, instead of reads
@@ -108,7 +108,7 @@ Typing ``featureCounts`` will give you information on how to run the tool. For t
 
 Have a look at the output file.
 
-The quantification with ``htseq`` take some time!, so we calculate it for you. Copy the ``Fly.htseq`` file and explore it.
+The quantification with ``htseq`` takes some time!, so we calculate it for you. Copy the ``Fly.htseq`` file and explore it.
 
 Would the different algorithms give similar results? One way to answer this is by comparing the top 50 most expressed genes. To do this we need to have them in the same format. 
 
