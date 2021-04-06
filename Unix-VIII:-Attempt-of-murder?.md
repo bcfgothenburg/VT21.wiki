@@ -57,9 +57,11 @@ make install
 
 Have a look under the ``bin`` directory, you should see ``clustalw2`` as an executable program.
 
-* To run ``clustalw2`` via the command line without having to type the absolute path, open your ~/.bash_profile with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``clustalw2`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
 
+```
 export PATH=/home/path_to_clustalw2_installation/bin:$PATH
+```
 
 * Save the document and close it
 * Run this command to execute the export command you just added:
@@ -83,30 +85,35 @@ Once you have run the tool, you will get an alignment file: ``rt.aln``. Have a l
 
 >**Q2. What can you conclude from this result?**
 
-To make this easier let's look at the data in a more graphic way. In this case, we will use [``figtree``](http://tree.bio.ed.ac.uk/software/figtree/). Download the compiled binaries using ``wget``  on ``https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree_v1.4.4.tgz``. Uncompress the file and go into the newly uncompressed directory. Check how to install the program by looking at the README file.
-
-As you may noticed, we do not need to do any compilation, the executable is already available and _almost_ ready to use. Following the instructions of the README file, we just need to __execute the "figtree" shell script__. 
-
-Go to the ``bin`` directory, there is a file called ``figtree``. As first glance we may think this is the program to be used. Make it executable, using ``chmod``, and run it by typing:
+To make this easier let's look at the data in a more graphic way. In this case, we will use [``figtree``](http://tree.bio.ed.ac.uk/software/figtree/). 
+* Download the compiled binaries using ``wget``  on ``https://github.com/rambaut/figtree/releases/download/v1.4.4/FigTree_v1.4.4.tgz``. 
+* Uncompress the file and go into the newly uncompressed directory. 
+* Check how to install the program by looking at the ``README`` file. As you may noticed, we do not need to do any compilation, the executable is already available and _almost_ ready to use. Following the instructions of the ``README`` file, we just need to __execute the "figtree" shell script__. 
+* Go to the ``bin`` directory, there is a file called ``figtree``. As first glance we may think this is the program to be used. 
+* Make it executable, using ``chmod``
+* Run it by typing:
 
 ```
 ./figtree
 ```
 
-You will get an access error for the ``lib/figtree.jar``. To understand this error, display the content of ``figtree``. Indeed, it is a script but it is not the actual program. 
+You will get an access error for the ``lib/figtree.jar``. To understand this error, display the content of ``figtree``. 
+
+Indeed, it is a script but it is not the actual program. 
 
 >**Q3. What is this script for? where is the ``figtree`` executable?**
 
-Once you have located the executable, run the program:
+Once you have located the executable, run the program with the following code:
 
 ```
 java -jar [location_to_the_program] &
 ```
+
 _Note: remember to make it executable (chmod)_
 
 To make this program available wherever you are, let's create an ``alias``. 
 * Open your ``.bashrc``
-* Type: alias run_figtree='java -jar /home/path_to_the_jar_file/figtree.jar &'
+* Type: ``alias run_figtree='java -jar /home/path_to_the_jar_file/figtree.jar &'``
 * Save the file
 * Source the file: ``source .bashrc``
 
