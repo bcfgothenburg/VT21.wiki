@@ -94,7 +94,7 @@ Q3. How many exons does PTEN have that belong to transcript id ENST00000371953?
 
 Q4. Which is the longest protein coding gene on chr10?
 
-Q5. How many nucleotides are covered with protein coding genes in chromosome 10?
+Q5. How many exons belongs to non-coding genes in chromosome 10?
 
 
 
