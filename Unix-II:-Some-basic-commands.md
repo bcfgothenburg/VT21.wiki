@@ -84,44 +84,44 @@ Q23. What is the most used word in **``science.txt``**?
 
 First we will practice awk using a GTF file which is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
 
-Q1. How many protein coding genes are there on chromosome 10? How many are there on the first part of chromosome 10? 
+Q24. How many protein coding genes are there on chromosome 10? How many are there on the first part of chromosome 10? 
 
-Q2. PTEN is well known tumour supressor gene located on chromosome 10. How many exons of PTEN is larger than..? 
+Q25. PTEN is well known tumour supressor gene located on chromosome 10. How many exons of PTEN is larger than..? 
 
-Q3. How many exons does PTEN have that belong to transcript id ENST00000371953?
+Q26. How many exons does PTEN have that belong to transcript id ENST00000371953?
 
-Q4. Which is the longest protein coding gene on chr10?
+Q27. Which is the longest protein coding gene on chr10?
 
-Q5. How many exons belongs to non-coding genes in chromosome 10?
+Q28. How many exons belongs to non-coding genes in chromosome 10?
 
 
 
 
 For the following exercises you will be using **``organisms_mtx.tsv``**. Inspect the file, each row is an organism and "how much" it has been found in different samples (columns). Try to use ``awk`` as much as you can to answer the following:
 
-Q. What are the dimensions of the table?
+Q29. What are the dimensions of the table?
 
-Q. Display the name of the organism and samples G_261 and S118.  _NOTE: the names of the organisms are separated by spaces, so don't forget to specify the input separator as TAB, otherwise awk will also take the spaces as separators and the columns will be shifted._
+Q30. Display the name of the organism and samples G_261 and S118.  _NOTE: the names of the organisms are separated by spaces, so don't forget to specify the input separator as TAB, otherwise awk will also take the spaces as separators and the columns will be shifted._
 
-Q. From the previous output, calculate the ratio between these 2 samples. First add "1" to each column, so when calculating ratios we don't have a problem when dividing by zero (this is the pseudocount method). Divide these values and displaying it as a fourth column. Separate each column by a tab and save the result to a file.
+Q31. From the previous output, calculate the ratio between these 2 samples. First add "1" to each column, so when calculating ratios we don't have a problem when dividing by zero (this is the pseudocount method). Divide these values and displaying it as a fourth column. Separate each column by a tab and save the result to a file.
 
 Using the file you just created answer the following:
 
-Q. How many organisms are equally expressed in G_261 and S118?
+Q32. How many organisms are equally expressed in G_261 and S118?
 
-Q. How many organisms have a ratio of 30 or more?
+Q33. How many organisms have a ratio of 30 or more?
 
-Q. How many Lactobacillus have a ration of 0,5 or less?
+Q34. How many Lactobacillus have a ration of 0,5 or less?
 
 
 
 Now inspect **``IgG_mutations.txt``**. This is a file where mutations (row) of different samples in different regions of Ig (CDR1, CDR2, FR2 and FR3) are summarized. Try to use ``awk`` as much as possible to answer the following:
 
-Q. How many mutations in FR2 are found?
+Q35. How many mutations in FR2 are found?
 
-Q. Are there any positions where the Serine is changed to Glycine?
+Q36. Are there any positions where the Serine is changed to Glycine?
 
-Q. Inspecting the previous result, there are some positions that do not have any mutations, what is the command (using ``awk``) to remove those lines?
+Q37. Inspecting the previous result, there are some positions that do not have any mutations, what is the command (using ``awk``) to remove those lines?
 
 Sometimes the expressions can be really long! specially when handling a lot of columns. To reduce typing a lot of code, we can use more complex expressions. In this case, an alternative approach would be to sum up the number of mutations for each row and remove the ones that sum up to cero.
 If you google a specific task, in this case "awk sum rows" you will get suggestions on how to achieve this. One of these suggestions is:
@@ -145,7 +145,7 @@ Every time a column is added, it will be stored in the variable ``j`` (``j+=$i``
 The final sum for each row will be then printed (``print j``).
 Once it's done adding each value and printing the result, ``j`` is set to cero (``j=0``), so we do not carry its value when we calculate the sum for the next row.
 
-Q. Try to use this expression to filter the rows where the sum of the mutations equals cero.
+Q38. Try to use this expression to filter the rows where the sum of the mutations equals cero.
 
 
 
