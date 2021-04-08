@@ -82,13 +82,11 @@ Q23. What is the most used word in **``science.txt``**?
 
 ## awk
 
-<SA exercises>
-
 First we will practice awk using a GTF file which is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
 
-Q1. How many protein coding genes are there on chromosome 10?
+Q1. How many protein coding genes are there on chromosome 10? How many are there on the first part of chromosome 10? 
 
-Q2. PTEN is well known tumour supressor gene located on chromosome 10. How long is this gene?
+Q2. PTEN is well known tumour supressor gene located on chromosome 10. How many exons of PTEN is larger than..? 
 
 Q3. How many exons does PTEN have that belong to transcript id ENST00000371953?
 
