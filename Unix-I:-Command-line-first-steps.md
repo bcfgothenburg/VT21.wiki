@@ -231,6 +231,62 @@ This command is calling our file to be executed. Note that using ``./`` we are p
 
 Now you should not get any error!. Nothing is happening though, since our file is empty.
 
+Open ``test.sh`` with a text editor. Remember to add ``&`` at the end of the command line, so we can use the server in parallel. Write the following text:
+
+      echo "Hi there! testing to run a program"
+
+Save the changes and in the CMD line, run again the program:
+
+      ./tesh.sh
+
+
+Now apply what you have learned in the following exercises
+
+## Selecting top genes from a TSV file
+
+
+1. Create a directory called ``Some_exercises``
+1. Create the following subdirectories within ``Some_exercises``: ``Raw`` and ``Results``1. Copy the ``VL_vs_Ctrl_DE.txt`` file from ``/home/marcela/unix/files`` in the newly created directory
+1. Make a copy of the file under the ``Raw`` directory. Add ``original`` in the name file
+1. Inspect the file and describe the format of the file: number of columns and rows, type of data
+1. Extract the following genes: 
+    ```
+    ENSG00000133742, ENSG00000196565, ENSG00000237568, ENSG00000119630, ENSG00000233705, 
+    ENSG00000206178, ENSG00000166450, ENSG00000124749, ENSG00000251095, ENSG00000084734, 
+    ENSG00000268460, ENSG00000178752, ENSG00000204644, ENSG00000174358
+    ```
+1. Save them in a file called ``highly_expressed.tsv``. _Hint: this can be done one by one or all at the same time, which is faster. Check the ``man`` page and give it a try_
+1. Extract the following genes: 
+    ```
+    ENSG00000142408, ENSG00000105366, ENSG00000234449, ENSG00000237647, ENSG00000138395, 
+    ENSG00000170558, ENSG00000114744 
+    ```
+1. Save them in a file alled ``lowly_expressed.tsv``.
+1. Merge both file into a file called ``top_list_genes.tsv``. How many genes do you have in this file?
+1. Move this file under ``Results``
+
+
+## Selecting sequences from a FASTA file
+
+1. Copy the ``rt.fa`` file from ``/home/marcela/unix/files``
+1. Inspect the file and describe the format
+1. How many sequences are there in the file? _Hint: you can use grep, just find a suitable pattern_
+1. Retrieve the sequence description and the nucleotide sequence of the gene annotated as ``LA17.RT``. _Hint: check the ``man`` pages of ``grep``, there is a flag that can display X amount of lines after the matching lines_ 
+1. Save it in a file called ``LA17.RT.fasta`` under the ``Results`` directory.
+1. Save the ``fasta`` sequences from all ``V clones`` to a file called ``V_clones.fasta``, also under ``Results``.
+1. Copy ``split_fasta.awk `` from ``/home/marcela/unix/files``. This is a tiny script that will save each sequence, of a fasta formated file, into its own file.
+1. Open the script in a text editor and replace ``*`` with ``rt.fa``, so we process only this file and not other ``.fa`` files we might have in this location.
+1. At the end of the script, add ``echo done!``, or some similar message so we know the program finished.
+1. Save the file and run it. _Note: Remember to check the permissions! it has to be executable_
+1. How many files where created?  _Hint: you can use regular expression (patterns) with ``ls``, for instance ``ls *.txt`` will list all the files that end in .txt, like VL_vs_Ctrl_DE.txt_
+1. Extract this motif ``TTCTGGGAAGT`` from all the newly created files. Is the motif found in all sequences (in this case files)? 
+
+## A little more of info
+
+1. Make a list of all your files and save them in a file called ``Files.txt``
+1. Display all the commands you have been using and save them in a file called ``[Todays_date].history``. _Hint: use the ``history`` command. If you want to check the date, just type ``date``. You can also format it in different ways, try ``date +%m%d%Y``_ 
+1. Who is logged in the server? _Hint: use the ``who`` command_
+1. What are they running? _Hint: use the ``top`` command_
 
 ***
 ### Next: [Unix II: Some basic commands](https://github.com/bcfgothenburg/VT21/wiki/Unix-II:-Some-basic-commands) 
