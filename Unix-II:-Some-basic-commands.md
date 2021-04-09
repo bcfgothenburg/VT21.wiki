@@ -82,7 +82,7 @@ Q23. What is the most used word in **``science.txt``**?
 
 ## awk
 
-First we will practice awk using the GTF file *Homo_sapiens.chr10.gtf*. A GTF file is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
+First we will practice awk using the GTF file **``Homo_sapiens.chr10.gtf``**. A GTF file is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
 
 Q24. How many protein coding genes are there on chromosome 10? How many are there on the first part of chromosome 10? Chromosome 10 is 133797422 nucleotides long. 
 
