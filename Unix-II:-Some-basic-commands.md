@@ -82,7 +82,7 @@ Q23. What is the most used word in **``science.txt``**?
 
 ## awk
 
-First we will practice awk using a GTF file which is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
+First we will practice awk using the GTF file *Homo_sapiens.chr10.gtf*. A GTF file is a common annotation format used in bioinformatics. Read more about the format [here](https://www.ensembl.org/info/website/upload/gff.html). Try to use awk as much as possible, sometimes you might need to combine awk with wc -l or sort.
 
 Q24. How many protein coding genes are there on chromosome 10? How many are there on the first part of chromosome 10? 
 
@@ -93,9 +93,6 @@ Q26. How many exons does PTEN have that belong to transcript id ENST00000371953?
 Q27. Which is the longest protein coding gene on chr10?
 
 Q28. How many exons belongs to non-coding genes in chromosome 10?
-
-
-
 
 For the following exercises you will be using **``organisms_mtx.tsv``**. Inspect the file, each row is an organism and "how much" it has been found in different samples (columns). Try to use ``awk`` as much as you can to answer the following:
 
