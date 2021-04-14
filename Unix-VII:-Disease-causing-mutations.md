@@ -63,7 +63,7 @@ composition of the protein. We will use the [ANNOVAR](http://annovar.openbioinfo
 
 * Download and untar the software from ``http://www.openbioinformatics.org/annovar/download/0wgxR2rIVP/annovar.latest.tar.gz``. _Hint: use wget_.
 * Go into the newly created ``annovar`` directory. You will see different executable perl scripts and the ``humandb`` directory that has several databases. 
-* To run ``annovar`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``annovar`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_annovar_installation:$PATH
@@ -73,7 +73,7 @@ export PATH=/home/path_to_annovar_installation:$PATH
 * Run this command to execute the export command you just added:
 
 ```
-source ~/.bash_profile
+source ~/.bashrc
 ```
 
 As usual, we need to modify our file to get the correct format to use
@@ -91,7 +91,7 @@ First use ``convert2annovar.pl`` and convert your ``vcf`` file to ``annovar`` fo
 Now, annotate the output file with ``table_annovar.pl`` using the following settings:
 
 ```
- * database-location         humandb/
+ * database-location         path_to_your_humandb/
  * buildver                  genome build version, use hg19
  * protocol                  comma-delimited string specifying database protocol, use refGene
  * operation                 comma-delimited string specifying type of operation, use g
