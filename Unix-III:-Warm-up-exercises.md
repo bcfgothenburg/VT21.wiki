@@ -90,7 +90,7 @@ so it looks like:
 ```
 
 
-## 4) Summarizing data
+## 4) Summarize data
 
 Copy `targetRegions.txt` from `/home/marcela/unix/files/`. These are the positions that were targeted for sequencing in a research project. 
 How many regions per chromosome were targeted? Make sure to order the data showing the chromosome with more regions on the top, like:
