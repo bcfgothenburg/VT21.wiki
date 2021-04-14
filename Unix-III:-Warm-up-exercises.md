@@ -105,7 +105,7 @@ How many regions per chromosome were targeted? Make sure to order the data showi
  4       chr5
 ```
 
-## 5) Generate a count matrix from a ``VCF`` file
+## 5) Generate a count matrix from a *VCF* file
 
 Copy `S1.vcf`, `S2.vcf` and `S3.vcf` from from `/home/marcela/unix/files/`. 
 This files show mutations detected in three different patients, let's summarize them.
