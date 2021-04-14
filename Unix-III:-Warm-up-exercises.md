@@ -105,6 +105,23 @@ How many regions per chromosome were targeted? Make sure to order the data showi
  4       chr5
 ```
 
+## 5) Generate a count matrix from a ``VCF`` file
+
+Copy `S1.vcf`, `S2.vcf` and `S3.vcf` from from `/home/marcela/unix/files/`. 
+This files show mutations detected in three different patients, let's summarize them.
+
+* Generate a summary of the amount of *PASS* mutations per sample (use ``for loop``)
+* Save each sample summary in a file called SX.summary
+* Create a matrix,where each row represents a chromosome and each column is a sample (use ``awk``)
+
+<!--for i in {1,2,3} ;do echo "sample S$i";more S$i.vcf | grep "^#" -v | grep PASS | cut -f1 | uniq -c > ;done
+ paste filt_S* | awk ' OFS="\t" {print $2,$1,$3,$5}'
+-->
+
+
+
+
+
 
 ***
 
