@@ -114,6 +114,35 @@ This files show mutations detected in three different patients, let's summarize 
 * Save each sample summary in a file called SX.summary
 * Create a matrix,where each row represents a chromosome and each column is a sample (use ``awk``)
 
+The output should look like:
+```
+chr     S1      S2      S3
+chr1    10160   9439    9986
+chr2    10201   9657    10408
+chr3    8063    7495    8221
+chr4    7246    6932    7368
+chr5    6885    6454    6629
+chr6    6717    6345    6570
+chr7    7857    7546    7822
+chr8    6075    5631    6000
+chr9    5180    4802    4895
+chr10   6127    5766    6127
+chr11   6590    6130    6464
+chr12   5902    5703    5744
+chr13   5089    4478    4577
+chr14   3508    3306    3596
+chr15   4438    4019    4396
+chr16   4967    4799    4940
+chr17   4517    4017    4350
+chr18   3254    3089    3299
+chr19   3746    3353    3584
+chr20   2425    2422    2629
+chr21   2586    2276    2589
+chr22   1807    1729    1909
+chrX    4620    4556    4829
+```
+
+
 <!--for i in {1,2,3} ;do echo "sample S$i";more S$i.vcf | grep "^#" -v | grep PASS | cut -f1 | uniq -c > ;done
  paste filt_S* | awk ' OFS="\t" {print $2,$1,$3,$5}'
 -->
