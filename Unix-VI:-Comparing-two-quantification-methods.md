@@ -29,7 +29,7 @@ awk '$3 ~ /chr3R/ {print $0}' Fly.sam| wc -l
 The next step is to compress this data type into a BAM file, the binary format of SAM. For that we will be using [samtools](http://www.htslib.org/doc/samtools.html), a set of tools to manipulate alignments:
 
 ```
-samtools view -Sb --threads 8 Fly.sam | samtools sort -o Fly.sort.bam - --threads 8
+samtools view -b --threads 8 Fly.sam.gz | samtools sort -o Fly.sort.bam - --threads 8
 ```
 
 >**Q3. What does this cmd line mean?**
@@ -83,7 +83,7 @@ make -f Makefile.Linux
 
 Have a look under the ``bin`` directory, you should see ``featureCounts`` as an executable program along with other programs.
 
-* To run ``featureCounts`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``featureCounts`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_featureCounts_installation/bin:$PATH
@@ -92,7 +92,7 @@ export PATH=/home/path_to_featureCounts_installation/bin:$PATH
 * Run this command to execute the export command you just added:
 
 ```
-source ~/.bash_profile
+source ~/.bashrc
 ```
 
 Typing ``featureCounts`` will give you information on how to run the tool. For this exercise copy the ``genes.gtf`` file from ``/home/marcela/unix/files/``, this file contains the list of genes in ``gtf`` format. Then use the ``Fly.sort.bam`` alignment file as input together with the following arguments:
