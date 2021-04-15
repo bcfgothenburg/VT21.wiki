@@ -94,7 +94,8 @@ This is a difficult format if you would like to automate a process. Rerun your c
 
 Usually hits with E-values less than 0.001 show good degree of similarity while hits with greater E-values show a distant phylogenetic relationship.
 
->**Q4. How many sequences have E-value equal or greater than 0.001?. Comparing the length of our protein (see Q1) to the alignment length of the hits we found, what is the range (in percentage) of the hits with E-value less than 0.001?**
+>**Q4. How many sequences have E-value equal or less than 0.001?. What is the coverage percentage of the hits with E-value greater than 0.001 with respect to our protein lenght (bp=125)?**
+
 <!--
  more P59594.tab.blastout | awk '$11<=0.001{print $0}' | wc -l
 57
@@ -144,9 +145,9 @@ make
 make test
 make install
 ```
-Have a look under the ``bin`` directoy, you should see ``meme`` as an executable program along with other programs.
+Have a look under the ``bin`` directory, you should see ``meme`` as an executable program along with other programs.
 
-* To run ``meme`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``meme`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to/meme_installation/bin:/home/path_to/meme_installation/libexec/meme-5.3.3:$PATH
@@ -154,7 +155,7 @@ export PATH=/home/path_to/meme_installation/bin:/home/path_to/meme_installation/
 * Save the document and close it
 * Run this command to excute the ``export`` command you just added:
 ```
-source ~/.bash_profile
+source ~/.bashrc
 ```
 
 Now you can run ``meme`` with default parameters to identify possible motifs in ``P59594_hits.fasta``.
