@@ -57,7 +57,7 @@ make install
 
 Have a look under the ``bin`` directory, you should see ``clustalw2`` as an executable program.
 
-* To run ``clustalw2`` via the command line without having to type the absolute path, open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
+* To run ``clustalw2`` via the command line without having to type the absolute path, open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
 export PATH=/home/path_to_clustalw2_installation/bin:$PATH
@@ -67,7 +67,7 @@ export PATH=/home/path_to_clustalw2_installation/bin:$PATH
 * Run this command to execute the export command you just added:
 
 ```
-source ~/.bash_profile
+source ~/.bashrc
 ```
 
 Now you can run ``clustalw2``:
