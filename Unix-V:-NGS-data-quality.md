@@ -43,12 +43,12 @@ To run the program just follow the instructions under ``Running FastQC Interacti
 
 Now that we know it runs, close the window. We will be using the non-interactive version. 
 
-First let's create an ``alias`` for this tool in our ``~/.bash_profile``, so you can use it wherever you are.
+First let's create an ``alias`` for this tool in our ``~/.bashrc``, so you can use it wherever you are.
 
-* Open your ``~/.bash_profile`` with a text editor
+* Open your ``~/.bashrc`` with a text editor
 * Type: ``alias run_fastqc='/home/path_to_the_fastqc_folder/fastqc'``
 * Save the file and close it
-* Source the file: ``source .bashrc``
+* Source the file: ``source ~/.bashrc``
 
 To know how to use the tool run:
 
@@ -75,30 +75,30 @@ There are different programs to filter our data based on quality. One of them is
 * Go into the uncompressed ``TrimGalore`` folder
 * Have a look at the ``README`` file. As you can see, this program needs [``cutadapt``](https://cutadapt.readthedocs.io/en/stable/), a program that removes adapter sequences and ``fastqc``, the program you just installed. Go ahead and check they are available by typing the code in the ``README`` file. Since the tool is already an executable program, we just need to add it to our ``.bashrc`` so we can access it from anywhere.
 
-* Open your ``~/.bash_profile`` with a text editor and add the following line (don´t forget to add the correct path):
+* Open your ``~/.bashrc`` with a text editor and add the following line (don´t forget to add the correct path):
 
 ```
-export PATH=/home/path_to_featureCounts_installation/bin
+export PATH=/home/path_to_TrimGalore:$PATH
 ```
 
 * Save the document and close it
 * Run this command to execute the export command you just added:
 
 ```
-source ~/.bash_profile
+source ~/.bash
 ```
 
 
 Typing ``trim_galore --help`` will give you information on how to run the tool. For this exercise we will run the tool in the background since it takes around 16 mins to complete, in the meantime you can either take a break or continue with the next tool. Run ``trim_galore`` using both ``fastq`` files with the following arguments (add the **``&``** sign at the end of your command to run it in the background):
 
 ```
---quality 20 
---length  30 
--paired 
---fastqc
+  * quality 20 
+  * length  30 
+  * paired 
+  * fastqc  True
 ```
 
->**Q4. How many sequences were removed? _Hint: look at the *fastq_trimming_report.txt files_**
+>**Q4. How many sequences were removed? _Hint: look at the ``fastq_trimming_report.txt files``_**
 
 As a comparison, let's filter the sequences with ``fastq_quality_filter``, a program from the
 [FASTX-Toolkit](http://hannonlab.cshl.edu/fastx_toolkit/commandline.html), which is already installed in the server. Type ``fastq_quality_filter -h`` to known how to run the tool. Use the following settings:
