@@ -7,6 +7,7 @@ Exercises for the course:
   * [Command line first steps](https://github.com/bcfgothenburg/VT21/wiki/Unix-I:-Command-line-first-steps) 
   * [Some basic commands](https://github.com/bcfgothenburg/VT21/wiki/Unix-II:-Some-basic-commands) 
   * [Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
+  * [Basic scripting](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Basic-scripting)
   * [Identifying homologous sequences of a SARS-Cov protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-V:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
   * [NGS data quality](https://github.com/bcfgothenburg/VT21/wiki/Unix-VI:-NGS-data-quality) 
   * [Comparing two quantification methods](https://github.com/bcfgothenburg/VT21/wiki/Unix-VII:-Comparing-two-quantification-methods)
