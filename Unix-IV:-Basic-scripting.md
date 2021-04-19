@@ -184,7 +184,16 @@ Number of sequences:  25
 You are more then welcome to add more info to your file if you want. 
 
 
+***
 
+### Next: [Unix IV: Basic scripting](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Basic-scripting) 
+### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
+
+
+
+***
+
+_Developed by Marcela Dávila, 2018._
 
 
 
