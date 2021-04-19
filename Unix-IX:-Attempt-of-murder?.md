@@ -151,7 +151,7 @@ Save the modified sequences into a file and run again ``clustalw2``. Open the co
 
 ***
 
-### Previous: [Unix VII: Disease causing mutations](https://github.com/bcfgothenburg/VT21/wiki/Unix-VII:-Disease-causing-mutations) 
+### Previous: [Unix VIII: Disease causing mutations](https://github.com/bcfgothenburg/VT21/wiki/Unix-VII:-Disease-causing-mutations) 
 ### Home: [Unix applied to genomic data](https://github.com/bcfgothenburg/VT21/wiki/Unix-applied-to-genomic-data) 
 
 
