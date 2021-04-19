@@ -110,9 +110,9 @@ How many regions per chromosome were targeted? Make sure to order the data showi
 Copy `S1.vcf`, `S2.vcf` and `S3.vcf` from from `/home/marcela/unix/files/`. 
 This files show mutations detected in three different patients, let's summarize them.
 
-* Generate a summary of the amount of *PASS* mutations per sample (use ``for loop``)
+* Generate a summary of the amount of *PASS* mutations per chromosome per sample (use ``for loop``)
 * Save each sample summary in a file called SX.summary
-* Create a matrix,where each row represents a chromosome and each column is a sample (use ``awk``)
+* Create a matrix, where each row represents a chromosome and each column is a sample (use ``awk``)
 
 The output should look like:
 ```
