@@ -119,8 +119,8 @@ Reformat ``Fly.featureCounts`` so you have it in the same format as ``Fly.htseq`
 
  
 ***
-### Next: [Unix VII: Disease causing mutations](https://github.com/bcfgothenburg/VT21/wiki/Unix-VII:-Disease-causing-mutations) 
-### Previous: [Unix V: NGS data quality](https://github.com/bcfgothenburg/VT21/wiki/Unix-V:-NGS-data-quality) 
+### Next: [Unix VIII: Disease causing mutations](https://github.com/bcfgothenburg/VT21/wiki/Unix-VIII:-Disease-causing-mutations) 
+### Previous: [Unix VI: NGS data quality](https://github.com/bcfgothenburg/VT21/wiki/Unix-VI:-NGS-data-quality) 
 
 
 
