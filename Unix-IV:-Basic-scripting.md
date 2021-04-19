@@ -186,14 +186,14 @@ You are more then welcome to add more info to your file if you want.
 
 ***
 
-### Next: [Unix IV: Basic scripting](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Basic-scripting) 
+### Next: [Unix V: Identifying homologous sequences of a SARS-Cov-protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-V:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
 ### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
 
 
 
 ***
 
-_Developed by Marcela Dávila, 2018._
+_Developed by Vanja Börjesson, 2021._
 
 
 
