@@ -150,7 +150,7 @@ arabidopsis_thaliana.fa,3,1949
 homo_sapiens.fa,2,5227
 mus_musculus.fa,3,957
 ```
-Start by open up a new file in eg. gedit, save it as  ``fasta_info.csv``. Add: 
+Start by open up a new file in eg. gedit, save it as  ``fasta_info.sh``. Add: 
 
 ```
 #!/bin/sh
