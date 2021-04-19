@@ -170,7 +170,7 @@ Have a look at the ``html`` report. Remember you can use ``firefox`` to open it.
 
 
 ***
-### Next: [Unix V: NGS data quality](https://github.com/bcfgothenburg/VT21/wiki/Unix-V:-NGS-data-quality) 
+### Next: [Unix VI: NGS data quality](https://github.com/bcfgothenburg/VT21/wiki/Unix-VI:-NGS-data-quality) 
 ### Previous: [Unix III: Warm up exercises](https://github.com/bcfgothenburg/VT21/wiki/Unix-III:-Warm-up-exercises) 
 
 
