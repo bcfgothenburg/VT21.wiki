@@ -122,8 +122,8 @@ Once you have all the files (raw, filtered and the corresponding reports from Fa
 
 
 ***
-### Next: [Unix VI: Comparing two quantification methods](https://github.com/bcfgothenburg/VT21/wiki/Unix-VI:-Comparing-two-quantification-methods) 
-### Previous: [Unix IV: Identifying homologous sequences of a SARS-Cov protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-IV:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
+### Next: [Unix VII: Comparing two quantification methods](https://github.com/bcfgothenburg/VT21/wiki/Unix-VII:-Comparing-two-quantification-methods) 
+### Previous: [Unix V: Identifying homologous sequences of a SARS-Cov protein](https://github.com/bcfgothenburg/VT21/wiki/Unix-V:-Identifying-homologous-sequences-of-a-SARS-Cov-protein) 
 
 ***
 
