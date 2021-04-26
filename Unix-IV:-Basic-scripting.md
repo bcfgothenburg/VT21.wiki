@@ -161,7 +161,7 @@ Start by open up a new file in eg. gedit, save it as  ``fasta_info.sh``. Add:
 # Usage:  
 ``` 
 
-Copy the directory ``/home/teacher5/Unix/Q12_data`` to your ``Bash_scripting`` directory. It contains three fasta files. Take a look at them.
+Copy the directory ``/home/teacher5/Unix_data/Q12_data`` to your ``Bash_scripting`` directory. It contains three fasta files. Take a look at them.
 
 Then start step by step to get the information you need. Don't try to write the whole script at once! 
 
