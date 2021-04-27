@@ -161,15 +161,15 @@ Start by open up a new file in eg. gedit, save it as  ``fasta_info.sh``. Add:
 # Usage:  
 ``` 
 
-Copy the directory ``/home/teacher5/Unix_data/Q12_data`` to your ``Bash_scripting`` directory. It contains three fasta files. Take a look at them.
+Copy the directory ``/home/teacher5/Unix_data/Q12_data`` to your ``Bash_scripting`` directory. It contains three ``fasta`` files. Take a look at them.
 
 Then start step by step to get the information you need. Don't try to write the whole script at once! 
 
-Q13. Create a new script that will take a fastq file as input and output a new file with the name of third argument. The file should include 1) Date when the script was excecuted, 2) name of the person who run it, 3) file name and 4) number of seuences in the file. 
+Q13. Create a new script that will take a ``fastq`´ file as input and output a new file with the name of the third argument. The file should include 1) Date when the script was executed, 2) name of the person who run it, 3) file name and 4) number of sequences in the file. 
 
-copy the fastq file from ``/home/teacher5/Unix_data/Fly_short.fastq`` to your directory.
+Copy the ``fastq`` file from ``/home/teacher5/Unix_data/Fly_short.fastq`` to your directory.
 
-Run it like
+Run it like:
 ```
 ./fastq_info.sh <fastq> <user_name> <output_name>
 ```
@@ -177,7 +177,7 @@ Run it like
 You should get the following output in your txt file: 
 ```
 Date:  Fri Apr 16 13:23:05 CEST 2021
-excecuted by:  Vanja
+executed by:  Vanja
 Filename:  Fly_short.fastq
 Number of sequences:  25
 ```
