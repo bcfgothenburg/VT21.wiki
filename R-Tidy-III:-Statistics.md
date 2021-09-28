@@ -60,4 +60,4 @@ Read the help pages by typing `?glance.lm` and `?augment.lm` in the R console in
 ### Previous: [More Data Management](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-II:-More-Data-Management) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT21/wiki/R-programming) 
 
-_Developed by Jari Martikainen (2020)_
+_Developed by Jari Martikainen and Björn Andersson (2020)_
