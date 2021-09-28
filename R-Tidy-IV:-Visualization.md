@@ -77,5 +77,5 @@ Learn more at [https://r4ds.had.co.nz/data-visualisation.html](https://r4ds.had.
 ### Previous: [Statistics](https://github.com/bcfgothenburg/VT21/wiki/R-Tidy-III:-Statistics)
 
 
-_Developed by Jari Martikainen (2020)_
+_Developed by Jari Martikainen and Björn Andersson (2020)_
 
