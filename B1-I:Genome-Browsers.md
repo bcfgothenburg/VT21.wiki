@@ -10,6 +10,12 @@ _Course: VT22 Bioinformatics 1 (SC00037)_
 **3. Ensembl and their retrieval engine BioMart**
 
 <hr>
+<p align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ncbi.jpg" width="20%">&nbsp;&nbsp;
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ucsc.PNG" width="40%">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/ensembl.PNG" width="20%">
+<\p>
+<hr>
 
    
 Here we will examine the blood coagulation Factor IX, which is associated with the bleeding disease: Hemophilia B.
